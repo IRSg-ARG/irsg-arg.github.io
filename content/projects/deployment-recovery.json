@@ -26,11 +26,11 @@
     ]
   },
   "approach": {
-    "heading": "Separate the recovery questions and their evidence.",
+    "heading": "Recover stable flight after release.",
     "paragraphs": [
       "Lorenzo Giordano investigated demanding post-release motion and nonlinear or switching control strategies in simulation. Rodrigo Nishikawa’s tailsitter study uses two recovery stages: first orient thrust to arrest the fall, then recover attitude and altitude, comparing PID and nonlinear model predictive control in simulation.",
-      "Sofia Simões implemented an ArduPilot recovery architecture that sequences free-fall detection, motor activation, stabilization and position holding. Its real drop sequence is shown separately from those simulation studies.",
-      "Yu Tang Liu’s published graph-policy work follows a learning-based direction, combining normal attitude tracking with aggressive recovery. Its dedicated project page presents the separate policy, training and real-flight evidence."
+      "Sofia Simões implemented an ArduPilot recovery architecture that sequences free-fall detection, motor activation, stabilization and position holding. Its onboard recording shows the real drop and recovery sequence.",
+      "Yu Tang Liu’s published graph-policy work follows a learning-based direction, combining normal attitude tracking with aggressive recovery. Its dedicated project page describes the policy, simulation training and real-flight evaluation."
     ],
     "steps": [
       {
@@ -55,7 +55,7 @@
     {
       "label": "ArduPilot drop sequence",
       "kind": "hardware",
-      "text": "The onboard recording from Sofia Simões’s work shows a real release/recovery sequence. It is not a standalone validation of Nishikawa’s simulated controller or Liu’s learned policy."
+      "text": "An onboard recording from Sofia Simões’s work shows a real release and recovery sequence using the ArduPilot architecture."
     },
     {
       "label": "High-speed deployment study",
@@ -65,12 +65,12 @@
     {
       "label": "Two-stage tailsitter study",
       "kind": "simulation",
-      "text": "Rodrigo Nishikawa’s published PID/NMPC recovery comparison is evaluated in simulation. It is not presented as a completed carrier-aircraft release experiment."
+      "text": "Rodrigo Nishikawa’s published two-stage tailsitter study compares PID and nonlinear model predictive control in simulation."
     },
     {
       "label": "Carrier deployment concept",
       "kind": "concept",
-      "text": "Long-range transport by a carrier aircraft motivates the research. The conceptual mission animation is not treated as evidence of an integrated real carrier deployment."
+      "text": "Long-range transport by a carrier aircraft motivates this deployment concept."
     }
   ],
   "media": [
@@ -78,7 +78,7 @@
       "id": "s11-media20",
       "label": "Hardware experiment · ArduPilot recovery sequence",
       "caption": "An onboard view of Sofia Simões’s real drop and recovery sequence.",
-      "description": "A physical UAV is released and progresses through an onboard recovery sequence. Exact controller tuning is not assigned to another project."
+      "description": "A physical UAV is released and progresses through an onboard recovery sequence."
     },
     {
       "id": "s11-media19",
@@ -90,7 +90,7 @@
       "id": "s11-image80",
       "label": "Simulation · tailsitter recovery",
       "caption": "A simulation associated with Rodrigo Nishikawa’s two-stage tailsitter recovery study.",
-      "description": "A simulated tailsitter recovery sequence, supplied as a playable derivative of the presentation animation."
+      "description": "An animation shows a simulated tailsitter recovery sequence."
     }
   ],
   "relatedSlugs": [

@@ -51,12 +51,12 @@
     {
       "label": "Real-world tracking and following",
       "kind": "hardware",
-      "text": "The published work also evaluates real-world operation. The supplied field demonstration illustrates following and target re-acquisition among bystanders."
+      "text": "The published work also evaluates real-world operation. The field demonstration illustrates following and target re-acquisition among bystanders."
     },
     {
       "label": "Conference and journal publications",
       "kind": "context",
-      "text": "The Drones article extends the ICARSC 2024 conference contribution. Both publications are linked with their distinct metadata."
+      "text": "The Drones article extends the ICARSC 2024 conference contribution."
     }
   ],
   "media": [

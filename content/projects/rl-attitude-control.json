@@ -28,7 +28,7 @@
     "paragraphs": [
       "The graph policy represents relationships between the vehicle state, task weights and attitude-control commands. Task weights specify the relative priorities of tracking, stabilization and smoothness within the same network.",
       "The policy is trained with multitask soft actor–critic in parallel Isaac Gym simulations. The published implementation has 697 learned parameters and operates onboard a Pixhawk 6X at approximately 400 Hz, without a companion computer.",
-      "The same policy is used for normal attitude tracking and aggressive recovery. The training visualization and physical flight recordings are presented as different forms of evidence."
+      "The same policy supports normal attitude tracking and aggressive recovery, with simulation-based training and physical flight evaluation."
     ],
     "steps": [
       {
@@ -58,12 +58,12 @@
     {
       "label": "Published recovery campaign",
       "kind": "hardware",
-      "text": "The published campaign reports 13 successful recoveries in 13 tests, with complete rotor disengagement for 1–3 seconds before recovery. These are the conditions of that test campaign, rather than a general reliability guarantee."
+      "text": "The published campaign reports 13 successful recoveries in 13 tests, with complete rotor disengagement for 1–3 seconds before recovery."
     },
     {
       "label": "Training environment",
       "kind": "simulation",
-      "text": "The Isaac Gym recording visualizes simulated training. It is separate from the outdoor recovery and attitude-tracking demonstrations."
+      "text": "The Isaac Gym recording shows parallel simulated UAV training for the multitask policy."
     }
   ],
   "media": [

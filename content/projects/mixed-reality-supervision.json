@@ -26,8 +26,8 @@
     "heading": "Interact with the mission in three dimensions.",
     "paragraphs": [
       "The published ICARSC 2026 work introduces a unified mixed-reality interface for dynamic swarm mission planning and control. Miguel Caeiro is its first author, with Akshat Singh, Rodrigo Ventura and Meysam Basiri; the real-UAV interface described in that paper uses velocity commands.",
-      "Akshat Singh’s broader doctoral research explores persistent spatial tasking and supervision of UAV teams. The supplied demonstration shows one UAV receiving a sequence of three-dimensional waypoints through a mixed-reality interface.",
-      "Further research aims to present vehicle positions, planned paths, hazards and uncertainty in context, and to direct human attention to situations requiring a decision. These are supervision goals rather than demonstrated reductions in operator workload."
+      "Akshat Singh’s broader doctoral research explores persistent spatial tasking and supervision of UAV teams. The demonstration shows one UAV receiving a sequence of three-dimensional waypoints through a mixed-reality interface.",
+      "Further research aims to display vehicle positions, planned paths, hazards and uncertainty in context and direct human attention to situations requiring a decision."
     ]
   },
   "evidence": [
@@ -39,12 +39,12 @@
     {
       "label": "One-UAV spatial tasking",
       "kind": "hardware",
-      "text": "The supplied presentation demonstration shows three-dimensional waypoint tasking with one physical UAV as part of the ongoing supervision research."
+      "text": "An ongoing hardware demonstration uses one UAV to execute a sequence of three-dimensional waypoints through a mixed-reality interface."
     },
     {
       "label": "Team supervision direction",
       "kind": "context",
-      "text": "Persistent multi-UAV supervision, uncertainty displays and attention by exception are research aims. The supplied one-UAV demonstration does not establish a team-scale workload benefit."
+      "text": "The broader research aims to support persistent multi-UAV supervision, uncertainty displays and attention by exception."
     }
   ],
   "media": [
@@ -52,7 +52,7 @@
       "id": "s11-media50",
       "label": "Ongoing research · hardware demonstration",
       "caption": "Spatial waypoint tasking with one UAV, shown in the ongoing mixed-reality supervision research.",
-      "description": "A mixed-reality interface is used to place a sequence of waypoints in three-dimensional space and a physical UAV follows the commanded path. The ICARSC 2026 paper documents a velocity-command interface; the relationship between that implementation and this spatial-tasking demonstration remains an author attribution question."
+      "description": "A mixed-reality interface is used to place a sequence of waypoints in three-dimensional space and a physical UAV follows the commanded path."
     }
   ],
   "relatedSlugs": [

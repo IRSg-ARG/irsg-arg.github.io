@@ -51,12 +51,12 @@
     {
       "label": "Simulation study",
       "kind": "simulation",
-      "text": "The published evaluation compares exploration time and path length in Test City and forest environments using different team sizes. These results come from simulation."
+      "text": "The published simulation evaluation compares exploration time and path length in Test City and forest environments using different team sizes."
     },
     {
       "label": "Environment-dependent team size",
       "kind": "simulation",
-      "text": "In the compact Test City scenario, the third UAV brings little additional benefit after the second. The forest scenario offers more scope for parallel exploration. The illustrated trials start the UAVs at the same location, so the conclusion is tied to those deployment conditions."
+      "text": "In the compact Test City scenario, a third UAV provides little additional benefit over two, while the forest scenario offers more scope for parallel exploration. The illustrated trials start the UAVs at the same location."
     }
   ],
   "media": [
@@ -64,13 +64,13 @@
       "id": "s11-media26",
       "label": "Simulation",
       "caption": "Distributed multi-UAV exploration in simulation, from André Ribeiro’s research.",
-      "description": "A simulated UAV team moves through an environment while constructing a map. The clip illustrates the distributed planning process rather than a physical flight."
+      "description": "A simulated UAV team constructs a map while coordinating exploration through distributed planning."
     },
     {
       "id": "s11-media27",
       "label": "Simulation",
       "caption": "A second simulated exploration run from the team-size comparison.",
-      "description": "Simulation footage from the comparison presented on slide 31. Robot counts should be read from the displayed experiment labels."
+      "description": "A simulation run illustrates the study's exploration team-size comparison."
     },
     {
       "id": "s11-media28",

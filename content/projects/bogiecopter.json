@@ -45,17 +45,17 @@
     {
       "label": "Surface locomotion",
       "kind": "hardware",
-      "text": "The supplied hardware recordings show inclined-surface movement and climbing with the physical BogieCopter prototype."
+      "text": "Hardware recordings show inclined-surface movement and climbing with the physical BogieCopter prototype."
     },
     {
       "label": "Flight capability",
       "kind": "hardware",
-      "text": "A separate indoor flight recording demonstrates that the aerial–ground design retains free-flight capability."
+      "text": "An indoor flight recording demonstrates the aerial–ground design’s free-flight capability."
     },
     {
       "label": "Energy comparison conditions",
       "kind": "context",
-      "text": "The paper’s power comparisons depend on operating mode, speed and payload. The demonstrations are not presented as a fixed multiplier for every inspection mission."
+      "text": "The paper reports power comparisons for specified operating modes, speeds and payloads."
     }
   ],
   "media": [
@@ -69,7 +69,7 @@
       "id": "s11-media10",
       "label": "Hardware experiment · indoor flight",
       "caption": "Indoor flight of the aerial–ground platform.",
-      "description": "BogieCopter flies indoors, showing the vehicle’s flight capability separately from its surface locomotion."
+      "description": "BogieCopter flies indoors, demonstrating its free-flight capability."
     },
     {
       "id": "s11-media12",

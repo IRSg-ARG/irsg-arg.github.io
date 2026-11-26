@@ -26,7 +26,7 @@
     "paragraphs": [
       "A Dirichlet-process Gaussian mixture model represents candidate viewpoints with graded cluster memberships and adapts model complexity to the frontier distribution.",
       "The method combines expected information gain with cluster coherence to form a probabilistic priority. A compatible exploration planner then uses that priority to choose its next motion.",
-      "This is a modular prioritization mechanism demonstrated with FAME and Frontier Shepherding (FroShe). Memberships relate viewpoints to mixture components; they are not a hard assignment of every frontier to a robot."
+      "The modular prioritization mechanism is demonstrated with FAME and Frontier Shepherding (FroShe). Soft memberships relate viewpoints to mixture components, and the planner selects the next motion."
     ],
     "steps": [
       {
@@ -51,7 +51,7 @@
       "s11-media31"
     ]
   },
-  "videoDescription": "The silent video begins with outdoor court footage and LiDAR-map views from a two-UAV experiment. It then shows a separate simulation comparison of exploration planners. The outdoor footage demonstrates feasibility; the reported percentage improvements below were measured in simulation.",
+  "videoDescription": "The silent video begins with outdoor court footage and LiDAR-map views from a two-UAV hardware experiment, followed by a simulation comparison of exploration planners.",
   "results": [
     {
       "id": "fame",
@@ -149,13 +149,13 @@
   "experimentHeading": "From priorities to exploration.",
   "experimentLabel": "OUTDOOR HARDWARE + SIMULATION",
   "evidenceHeading": [
-    "Two evaluations.",
-    "Different conclusions."
+    "Simulation and",
+    "outdoor evaluation."
   ],
   "evidenceIntroduction": "Simulation measures changes in exploration time against defined baselines. Outdoor trials demonstrate the feasibility of the two-UAV system.",
-  "simulationContext": "Across tested team sizes and forest densities, with unrestricted communication. Each planner is compared with its own enhanced version.",
+  "simulationContext": "Across tested team sizes and forest densities, with unrestricted communication. FAME + FP and FroShe + FP are each compared with their original planner.",
   "hardwareContext": "Two UAVs using the FAME-based implementation explored an outdoor court. The endpoint was 95% coverage in each trial.",
-  "hardwareNote": "These three trials demonstrate hardware feasibility. They are separate from the simulated percentage improvements above.",
+  "hardwareNote": "The three trials demonstrate the feasibility of two-UAV exploration in the outdoor court.",
   "themeId": "exploration",
   "status": "Published research"
 }

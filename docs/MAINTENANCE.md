@@ -65,6 +65,12 @@ S12 assets were extracted only from the newly supplied platforms.pptx. The origi
 
 ## Add a project without changing layout
 
+For two related highlight images, set `primaryMediaIds` to their IDs in display order and optionally set `mediaHeading`. Both IDs must occur in `media`. The figures share a row on desktop and stack on narrow screens; `primaryMediaId` still controls the research-index cover.
+
+Project people cards place Meysam Basiri last and display his appointment, `Tenured Researcher, ISR`. This is a display choice only: retain exact publication author order in `content/publications.json` and all citation exports.
+
+Write public descriptions for website visitors. Keep slide numbers, extraction notes, exclusions and attribution questions in private source references or review documents. Describe experimental, simulation and concept media directly with accurate labels.
+
 For an ordinary project, copy a type **catalogue** record in **content/projects/**, such as **tilting-wings.json** or **frontier-shepherding.json**. Supply its unique slug, title, themeId, summary/introduction, status, people names, exact publicationIds, problem, approach, evidence and selected media. Every media entry has its own scientific label, caption and visual description. The primaryMediaId must refer to one of those entries. Use relatedSlugs to connect existing project pages.
 
 The builder discovers all project JSON files, creates **/research/SLUG/**, includes them in the research index and sitemap, and links homepage themes using projectSlugs. **content/research.json** controls research groups; use a valid themeId. Add a project to the relevant homepage theme if appropriate.

@@ -35,7 +35,7 @@
       },
       {
         "title": "Evaluate the complete vehicle",
-        "text": "Measure the net effect rather than assuming that added lift guarantees lower energy use."
+        "text": "Measure how wing incidence affects the complete vehicle’s net energy use."
       }
     ]
   },
@@ -43,12 +43,12 @@
     {
       "label": "Flying prototype",
       "kind": "hardware",
-      "text": "The supplied recording demonstrates that the tilting-wing prototype is flying. It is evidence of prototype operation."
+      "text": "A hardware flight recording demonstrates operation of the tilting-wing prototype."
     },
     {
       "label": "Research objective",
       "kind": "context",
-      "text": "An optimized incidence schedule and a quantified net energy benefit are ongoing research objectives, rather than established results of this demonstration."
+      "text": "Ongoing research aims to optimize the wing-incidence schedule and quantify the complete vehicle’s net energy benefit."
     }
   ],
   "media": [
@@ -56,7 +56,7 @@
       "id": "s11-media17",
       "label": "Ongoing research · prototype flight",
       "caption": "Diogo Nunes’s tilting-wing prototype in flight.",
-      "description": "A physical prototype flies while carrying the adjustable wing configuration. The clip does not establish a quantified energy benefit."
+      "description": "A physical prototype flies while carrying adjustable wings."
     }
   ],
   "relatedSlugs": [

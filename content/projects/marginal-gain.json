@@ -11,7 +11,7 @@
     "Rodrigo Ventura"
   ],
   "publicationIds": [],
-  "primaryMediaId": "s11-image127",
+  "primaryMediaId": "u08-marginal-gain-video",
   "problem": {
     "heading": "Count newly observed space once.",
     "paragraphs": [
@@ -42,22 +42,27 @@
   },
   "evidence": [
     {
-      "label": "Method development",
+      "label": "GPU-accelerated planning",
       "kind": "context",
-      "text": "The current research direction explores GPU-accelerated evaluation of path-dependent information gain for onboard exploration planning."
+      "text": "The method evaluates path-dependent information gain for onboard exploration planning using GPU-parallel overlap tests."
     },
     {
-      "label": "Overlap illustration",
-      "kind": "concept",
-      "text": "The diagram explains how successive viewpoints can share visible regions and why those regions should receive credit only once along a candidate path."
+      "label": "Large-maze exploration",
+      "kind": "simulation",
+      "text": "RH-NBVP and AEP are compared using absolute and marginal information gain. The simulation visualizes exploration paths and unexplored map volume over mission time."
+    },
+    {
+      "label": "Outdoor UAV experiments",
+      "kind": "hardware",
+      "text": "Outdoor flights compare AEP with absolute and marginal information gain, with camera views and 3D map reconstructions."
     }
   ],
   "media": [
     {
-      "id": "s11-image127",
-      "label": "Explanatory diagram",
-      "caption": "Overlapping fields of view along a candidate path illustrate the distinction between absolute and marginal information gain.",
-      "description": "A drawn UAV path passes several viewpoints. Shared viewing regions are shaded to distinguish repeated observations from additional visible space."
+      "id": "u08-marginal-gain-video",
+      "label": "Simulation and outdoor UAV experiments",
+      "caption": "RH-NBVP and AEP comparisons in simulation, followed by outdoor AEP experiments with absolute and path-dependent marginal gain.",
+      "description": "Simulation compares RH-NBVP and AEP with absolute and marginal information gain, followed by outdoor UAV flights and reconstructed maps."
     }
   ],
   "relatedSlugs": [
@@ -72,11 +77,11 @@
   "sourceReferences": [
     "S11 slides 40–41; supplied speaker notes",
     "WEBSITE_INFORMATION_SHEET.md sections 5D, 7 and 17",
-    "catalogue/media_manifest.json s11-image127 (visually inspected; no provisional numbers)"
+    "catalogue/media_manifest.json s11-image127 (visually inspected; no provisional numbers)",
+    "U08: updated simulation and outdoor experiment video supplied by Meysam Basiri on 26 November 2026 for publication as the main project media."
   ],
   "editorQuestions": [
     "Obtain the current manuscript, exact author list and submission/publication status before adding a publication record.",
-    "Hold s11-media42 and the slide-41 result material until the numerical baselines and experimental conditions are verified.",
     "The presentation’s computation-speedup and real-flight time claims are intentionally omitted from public copy; confirm CPU implementation/hardware comparison, flight baseline and time-to-95%-coverage endpoint before using them.",
     "The page’s people list follows the supplied project catalogue and is a research-contributor list, not a verified manuscript author order."
   ],

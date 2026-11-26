@@ -171,7 +171,7 @@
     "height": 720,
     "durationSeconds": 61.083333,
     "experimentType": "real experiment",
-    "alt": "Silent outdoor footage shows two physical UAVs spreading their exploration across frontier regions. The hardware demonstration is separate from the simulation comparisons.",
+    "alt": "Silent outdoor footage shows two physical UAVs spreading their exploration across frontier regions.",
     "caption": "Two UAVs, 600 m² forest-like environment; distinct from simulation time-improvement results.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -892,8 +892,8 @@
     "durationSeconds": 44.375,
     "experimentType": "real experiment",
     "alt": "A real UAV flight is presented with the evolving trajectory and registered LiDAR map. The clip illustrates onboard motion estimation and online mapping.",
-    "caption": "Outdoor flight footage with online map visualisation.",
-    "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
+    "caption": "Onboard LiDAR-inertial localization and mapping. Video: John Lewis Devassy.",
+    "credit": "Video: John Lewis Devassy.",
     "audio": "silent review derivative",
     "source": {
       "id": "S11",
@@ -947,7 +947,7 @@
     "height": 720,
     "durationSeconds": 49.921995,
     "experimentType": "real experiment",
-    "alt": "A follower aerial robot uses sound from a leader to maintain relative awareness and follow it. This is the acoustic demonstration on the left of slide 9, separate from the LiDAR experiment shown alongside it.",
+    "alt": "A follower aerial robot uses sound from a leader to maintain relative awareness and follow it.",
     "caption": "Known acoustic signals support relative positioning; source audio retained for review.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "source audio retained",
@@ -975,7 +975,7 @@
     "height": 720,
     "durationSeconds": 23.208333,
     "experimentType": "real experiment",
-    "alt": "Two UAVs fly outdoors while the observing platform maintains an estimate of the target's relative motion. The clip accompanies the ICARSC 2026 dual-IMU study.",
+    "alt": "Two UAVs fly outdoors while the observing platform maintains an estimate of the target's relative motion.",
     "caption": "Observer and target UAV flight; numerical baselines belong to the ICARSC paper.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -1031,7 +1031,7 @@
     "height": 960,
     "durationSeconds": null,
     "experimentType": "research photo or experimental still",
-    "alt": "A supplied photograph of the relative-localization research platforms.",
+    "alt": "Photograph of the relative-localization research platforms.",
     "caption": "A supplied photograph of the relative-localization research platforms.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": null,
@@ -1059,7 +1059,7 @@
     "height": 720,
     "durationSeconds": 14.458333,
     "experimentType": "real experiment",
-    "alt": "Aerial-robot acoustic localization footage illustrates sensing a sound source and combining observations through robot motion. This is the acoustic experiment from slide 47.",
+    "alt": "Aerial-robot acoustic localization footage illustrates sensing a sound source and combining observations through robot motion.",
     "caption": "Historical acoustic-target experiment. Source audio retained for review.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "source audio retained",
@@ -1142,7 +1142,7 @@
     "height": 720,
     "durationSeconds": 30.833333,
     "experimentType": "real experiment",
-    "alt": "A physical UAV pursues a target outdoors. The clip illustrates the single-robot hardware experiment and does not show a cooperative multi-UAV hardware formation.",
+    "alt": "A single physical UAV pursues a target outdoors.",
     "caption": "João Matias’s work. This real experiment is single-UAV; multi-UAV validation is simulation.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -1198,7 +1198,7 @@
     "height": 688,
     "durationSeconds": 62.583333,
     "experimentType": "simulation",
-    "alt": "A simulated scene shows two UAVs tracking and following a target while coordinating their motion. This clip presents the full cooperative pipeline, not a real two-UAV flight.",
+    "alt": "A simulated scene shows two UAVs tracking and following a target while coordinating their motion through the complete cooperative pipeline.",
     "caption": "Full two-UAV pipeline in simulation, including state sharing and visibility-aware planning.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -1479,7 +1479,7 @@
     "durationSeconds": 18.958333,
     "experimentType": "design animation",
     "alt": "A CAD/design visualization shows the platform’s mechanical configuration.",
-    "caption": "CAD/design visualisation; not flight footage.",
+    "caption": "Design animation of the trimodal UAV’s mechanical configuration.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
     "source": {
@@ -1534,7 +1534,7 @@
     "height": 720,
     "durationSeconds": 19.791667,
     "experimentType": "ongoing prototype",
-    "alt": "A physical prototype flies while carrying the adjustable wing configuration. The clip does not establish a quantified energy benefit.",
+    "alt": "A physical prototype flies while carrying adjustable wings.",
     "caption": "Diogo Nunes’s ongoing work; no quantified net energy benefit established here.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -1562,7 +1562,7 @@
     "height": 720,
     "durationSeconds": 13.458333,
     "experimentType": "real experiment",
-    "alt": "A physical UAV is released and progresses through an onboard recovery sequence. Exact controller tuning is not assigned to another project.",
+    "alt": "A physical UAV is released and progresses through an onboard recovery sequence.",
     "caption": "Sofia Simões’s onboard sequence in slide 23; verify exact controller attribution before detailed claims.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -1750,7 +1750,7 @@
   },
   {
     "id": "s11-image92",
-    "title": "Presentation image 92",
+    "title": "Computed multi-UAV deployment and search plan",
     "type": "image",
     "path": "media/images/image092.webp",
     "poster": null,
@@ -1777,7 +1777,7 @@
   },
   {
     "id": "s11-image91",
-    "title": "Presentation image 91",
+    "title": "Prior target likelihood and no-fly regions",
     "type": "image",
     "path": "media/images/image091.webp",
     "poster": null,
@@ -1812,7 +1812,7 @@
     "height": 720,
     "durationSeconds": 41.708333,
     "experimentType": "simulation",
-    "alt": "A simulated UAV team moves through an environment while constructing a map. The clip illustrates the distributed planning process rather than a physical flight.",
+    "alt": "A simulated UAV team constructs a map while coordinating exploration through distributed planning.",
     "caption": "André Ribeiro, Drones 2024. Robot count should follow the source labels/experiment, not be inferred from the filename.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -2035,7 +2035,7 @@
     "height": 720,
     "durationSeconds": 13.5,
     "experimentType": "concept animation",
-    "alt": "The animation illustrates UAV paths, temporary disconnection and information-exchange opportunities. It does not show an actual optimized SpArC-NARTs result.",
+    "alt": "A concept animation illustrates UAV paths, temporary disconnection and opportunities for information exchange.",
     "caption": "Explicitly labelled conceptual on slide 44. Not an actual optimized trajectory/result from SpArC-NARTs.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -2091,7 +2091,7 @@
     "height": 720,
     "durationSeconds": 57.875,
     "experimentType": "real experiment",
-    "alt": "A mixed-reality interface is used to place a sequence of waypoints in three-dimensional space and a physical UAV follows the commanded path. The ICARSC 2026 paper documents a velocity-command interface; the relationship between that implementation and this spatial-tasking demonstration remains an author attribution question.",
+    "alt": "A mixed-reality interface is used to place a sequence of waypoints in three-dimensional space and a physical UAV follows the commanded path.",
     "caption": "Slide 53 describes one-UAV autonomous waypoint execution; distinguish this demonstration from the velocity-command interface described in the ICARSC paper.",
     "credit": "Supplied by Meysam Basiri from the group research presentation; project researchers credited in context.",
     "audio": "silent review derivative",
@@ -2532,7 +2532,7 @@
     "height": 466,
     "durationSeconds": null,
     "experimentType": "research platform image",
-    "alt": "Two flight views of a quadrotor airframe included in the supplied platform slide.",
+    "alt": "Two flight views of a quadrotor airframe.",
     "caption": "Quadrotor flight configurations.",
     "credit": "Included in the platform presentation supplied by Meysam Basiri for the group website.",
     "source": {
@@ -2680,7 +2680,7 @@
     "height": 447,
     "durationSeconds": null,
     "experimentType": "research platform image",
-    "alt": "A compact quadrotor airframe with red propellers, shown in the supplied slide.",
+    "alt": "A compact quadrotor airframe with red propellers.",
     "caption": "Compact quadrotor airframe.",
     "credit": "Included in the platform presentation supplied by Meysam Basiri for the group website.",
     "source": {
@@ -2705,6 +2705,124 @@
     },
     "sourceHashes": {
       "media/platforms/platform-14.webp": "370f81c0275b9fde3ac481104dd3b5b03326141cda989ce78446dfb7bae8da43"
+    }
+  },
+  {
+    "id": "u06-irsg-logo",
+    "title": "IRSg — Intelligent Robots and Systems",
+    "type": "image",
+    "path": "media/logos/irsg.jpeg",
+    "poster": null,
+    "width": 1600,
+    "height": 1600,
+    "durationSeconds": null,
+    "experimentType": "group logo",
+    "alt": "IRSg — Intelligent Robots and Systems Group",
+    "caption": "Intelligent Robots and Systems Group.",
+    "credit": "Provided by Meysam Basiri for the group website.",
+    "source": {
+      "id": "U06",
+      "file": "IRSg lgo.jpeg",
+      "suppliedOn": "2026-11-26",
+      "authorization": "User supplied this asset and requested its publication on the group website."
+    },
+    "sourceHashes": {
+      "media/logos/irsg.jpeg": "999d85755d15895f5b3be355111e398b383d8a427e757f1a42d3bfe9c7f73717"
+    }
+  },
+  {
+    "id": "u07-isr-logo",
+    "title": "ISR Lisboa",
+    "type": "image",
+    "path": "media/logos/isr-lisboa.png",
+    "poster": null,
+    "width": 1024,
+    "height": 443,
+    "durationSeconds": null,
+    "experimentType": "institutional logo",
+    "alt": "Instituto de Sistemas e Robótica — Lisboa",
+    "caption": "Institute for Systems and Robotics, Lisboa.",
+    "credit": "Provided by Meysam Basiri for the group website.",
+    "source": {
+      "id": "U07",
+      "file": "ISR logo.png",
+      "suppliedOn": "2026-11-26",
+      "authorization": "User supplied this asset and requested its publication on the group website."
+    },
+    "sourceHashes": {
+      "media/logos/isr-lisboa.png": "f5f6f0e261da4c9e4d2003034c02c1792a4eb663944ab0e9ae789e50f298e6b8"
+    }
+  },
+  {
+    "id": "u08-marginal-gain-video",
+    "title": "Path-dependent marginal gain: simulation and outdoor experiments",
+    "type": "video",
+    "path": "media/videos/marginal-gain-comparison.mp4",
+    "poster": "media/posters/marginal-gain-comparison.jpg",
+    "width": 1280,
+    "height": 720,
+    "durationSeconds": 35.97,
+    "experimentType": "simulation and real experiment",
+    "alt": "Simulation compares RH-NBVP and AEP with absolute and marginal information gain, followed by outdoor UAV flights and reconstructed maps.",
+    "caption": "Path-dependent marginal gain evaluated in simulation and outdoor UAV experiments.",
+    "credit": "Provided by Meysam Basiri for the group website.",
+    "audio": "original audio retained",
+    "source": {
+      "id": "U08",
+      "file": "marginal gain page.mp4",
+      "suppliedOn": "2026-11-26",
+      "authorization": "User supplied this asset and requested its publication on the group website.",
+      "posterFrameSeconds": 15
+    },
+    "sourceHashes": {
+      "media/videos/marginal-gain-comparison.mp4": "0d84bda8a84e959421af5ae0f165e3ac6757d4932b3f4fdf19170a682bbb6299",
+      "media/posters/marginal-gain-comparison.jpg": "f2d7afc0f143d575bbc66d6f8b23fe29645d756f6e941d9b2aa2623642617242"
+    }
+  },
+  {
+    "id": "u09-lio-golfcourse-platform",
+    "title": "Quinta do Peru test site and LiDAR UAV",
+    "type": "image",
+    "path": "media/images/lio-golfcourse-and-uav.png",
+    "poster": null,
+    "width": 2273,
+    "height": 892,
+    "durationSeconds": null,
+    "experimentType": "hardware experiment photograph",
+    "alt": "Aerial view of the Quinta do Peru golf course on the left and the LiDAR-equipped research UAV on the right.",
+    "caption": "Quinta do Peru golf course in Setúbal and the LiDAR-equipped UAV used in the outdoor study.",
+    "credit": "Provided by Meysam Basiri for the group website.",
+    "source": {
+      "id": "U09",
+      "file": "golfcourse and uav.png",
+      "suppliedOn": "2026-11-26",
+      "authorization": "User supplied this asset and requested its publication on the group website."
+    },
+    "sourceHashes": {
+      "media/images/lio-golfcourse-and-uav.png": "297f264605dc6c2ada88524f3556be84b3611477563cce515eefd6c706c13eb4"
+    }
+  },
+  {
+    "id": "u10-lio-map-comparison",
+    "title": "Outdoor reconstruction: proposed method and FAST-LIO2",
+    "type": "image",
+    "path": "media/images/lio-map-comparison.png",
+    "poster": null,
+    "width": 752,
+    "height": 406,
+    "durationSeconds": null,
+    "experimentType": "hardware experiment reconstruction",
+    "alt": "Side-by-side 3D maps: the proposed reliability-weighted method on the left and FAST-LIO2 on the right.",
+    "caption": "Golf-course reconstructions: proposed method (left) and FAST-LIO2 (right).",
+    "credit": "Provided by Meysam Basiri for the group website.",
+    "source": {
+      "id": "U10",
+      "file": "maps.png",
+      "suppliedOn": "2026-11-26",
+      "authorization": "User supplied this asset and requested its publication on the group website."
+    },
+    "sourceHashes": {
+      "media/images/lio-map-comparison.png": "2455dbdb3af11aacf85c5ab450d0f2186d19463ef8505a17bbee2bb2ee4a9fc4"
     }
   }
 ]

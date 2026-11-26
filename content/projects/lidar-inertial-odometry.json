@@ -13,7 +13,7 @@
   "publicationIds": [
     "niusha2026quality"
   ],
-  "primaryMediaId": "s11-image37",
+  "primaryMediaId": "s11-media1",
   "problem": {
     "heading": "Every return is not equally informative.",
     "paragraphs": [
@@ -25,8 +25,7 @@
     "heading": "Assess trust before updating the state.",
     "paragraphs": [
       "The method introduces proactive measurement weighting into FAST-LIO2. It examines local intensity consistency, geometric planarity and measurement range to estimate how much confidence to place in each LiDAR point.",
-      "These physical and geometric cues adjust measurement covariance. More reliable observations exert greater influence on the state correction, while weaker observations contribute less.",
-      "The reliability study builds on the group's broader onboard localization work. Its benchmark comparison is distinct from the general mapping demonstration shown here, which comes from John Lewis Devassy's exploration experiments."
+      "These physical and geometric cues adjust measurement covariance. More reliable observations exert greater influence on the state correction, while weaker observations contribute less."
     ],
     "steps": [
       {
@@ -49,39 +48,34 @@
   },
   "evidence": [
     {
-      "label": "Featureless benchmark evaluation",
-      "kind": "benchmark",
-      "text": "The published quantitative reliability evaluation uses the MARS-LVIG Featureless benchmark. It evaluates the weighted FAST-LIO2 correction separately from the outdoor mapping examples."
-    },
-    {
-      "label": "Qualitative outdoor reconstruction",
+      "label": "Outdoor evaluation at Quinta do Peru",
       "kind": "hardware",
-      "text": "The golf-course reconstructions provide qualitative evidence of geometric consistency. They should be read as outdoor mapping examples, rather than as the source of the benchmark's percentage error reduction."
+      "text": "Tests at Quinta do Peru golf course in Setúbal reduced mean pose error by about 62% compared with FAST-LIO2, with an increase of around 4% in computational time."
     },
     {
-      "label": "General onboard mapping demonstration",
-      "kind": "context",
-      "text": "The real-flight clip from John Lewis Devassy's work illustrates the underlying LiDAR–IMU localization layer and online map registration. It is not a direct comparison of the reliability-weighted method with its baseline."
+      "label": "Sharper 3D reconstruction",
+      "kind": "hardware",
+      "text": "The proposed method produces sharper structures and more consistent 3D reconstructions in the outdoor maps. The comparison shows the proposed method on the left and FAST-LIO2 on the right."
     }
   ],
   "media": [
     {
-      "id": "s11-image37",
-      "label": "Research platform photograph",
-      "caption": "A compact-LiDAR research UAV in flight, shown alongside the measurement-reliability research.",
-      "description": "Photograph of the group's LiDAR-equipped aerial research platform."
-    },
-    {
       "id": "s11-media1",
-      "label": "Real experiment · localization context",
-      "caption": "Onboard LiDAR-inertial mapping from John Lewis Devassy's exploration work. This demonstrates the localization layer, separately from Niusha Khosravi's reliability benchmark.",
-      "description": "A real UAV flight is presented with the evolving trajectory and registered LiDAR map. The clip illustrates onboard motion estimation and online mapping."
+      "label": "Onboard localization and mapping · outdoor flight",
+      "caption": "Onboard LiDAR-inertial localization and mapping. Video: John Lewis Devassy.",
+      "description": "An outdoor UAV flight is shown alongside its evolving trajectory and registered LiDAR map."
     },
     {
-      "id": "s11-image41",
-      "label": "Explanatory animation",
-      "caption": "An illustration of measurement trust entering the LiDAR-inertial fusion process.",
-      "description": "The animation explains confidence weighting in sensor fusion; it does not show an experimental trajectory."
+      "id": "u09-lio-golfcourse-platform",
+      "label": "Outdoor test site and research platform",
+      "caption": "Quinta do Peru golf course in Setúbal and the LiDAR-equipped UAV used in the outdoor study.",
+      "description": "Aerial view of the Quinta do Peru golf course on the left and the LiDAR-equipped research UAV on the right."
+    },
+    {
+      "id": "u10-lio-map-comparison",
+      "label": "Proposed method (left) · FAST-LIO2 (right)",
+      "caption": "Quinta do Peru golf-course maps. The proposed method (left) produces sharper structures and more consistent reconstruction than FAST-LIO2 (right).",
+      "description": "Side-by-side 3D maps: the proposed reliability-weighted method on the left and FAST-LIO2 on the right."
     }
   ],
   "relatedSlugs": [
@@ -97,11 +91,10 @@
     "WEBSITE_INFORMATION_SHEET.md sections 5A and 7; paper-supported benchmark context overrides conflicting slide-8 speaker shorthand",
     "PROJECT_AND_MEDIA_INDEX.md: Reliable onboard LiDAR-inertial localization",
     "S11 slides 7–8; complete supplied slide text, notes and media manifest",
-    "niusha2026quality"
+    "niusha2026quality",
+    "Author update, 26 November 2026: Quinta do Peru, Setúbal outdoor evaluation; about 62% lower mean pose error and around 4% additional computation against FAST-LIO2. U09/U10 provide the test-site/platform and map images; proposed method is left, FAST-LIO2 is right. This author clarification supersedes the earlier brief attribution question."
   ],
-  "editorQuestions": [
-    "If adding numerical LIO results or comparison plots, retain the MARS-LVIG Featureless benchmark, metric definitions and baseline. The slide-8 spoken attribution of the percentage reduction to the golf course conflicts with the paper-supported information sheet."
-  ],
+  "editorQuestions": [],
   "type": "catalogue",
   "themeId": "localization"
 }

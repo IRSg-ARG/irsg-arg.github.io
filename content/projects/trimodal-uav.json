@@ -13,7 +13,7 @@
   "publicationIds": [
     "vale2025trimodal"
   ],
-  "primaryMediaId": "s11-media14",
+  "primaryMediaId": "s11-media13",
   "problem": {
     "heading": "One flight mode cannot serve every task equally well.",
     "paragraphs": [
@@ -25,7 +25,7 @@
     "heading": "Combine three locomotion modes in one platform.",
     "paragraphs": [
       "The vehicle integrates ground motion, quadrotor-style hovering and fixed-wing forward flight in a modular platform. ArduPilot integration connects the design with practical onboard operation.",
-      "The published work includes wind-tunnel and field evaluation. The project brings together the mechanical configuration, control integration and operating-mode transitions rather than relying only on a design concept."
+      "Wind-tunnel and field evaluation cover the mechanical configuration, onboard control integration and operating-mode transitions."
     ],
     "steps": [
       {
@@ -46,25 +46,25 @@
     {
       "label": "Field flight evaluation",
       "kind": "hardware",
-      "text": "The supplied field-test video shows the physical trimodal UAV operating in its flight configurations, with operating-mode annotations."
+      "text": "Field tests demonstrate the physical trimodal UAV operating in its flight configurations."
     },
     {
       "label": "Ground operation and transitions",
       "kind": "hardware",
-      "text": "A separate field recording demonstrates ground navigation and transitions. It complements the flight tests rather than serving as a simulation of them."
+      "text": "Outdoor experiments demonstrate ground navigation and transitions between operating conditions."
     },
     {
       "label": "Range and endurance",
       "kind": "context",
-      "text": "The paper’s range estimates are configuration-specific and derived from measured power and an assumed battery capacity. Range and endurance are different quantities; no universal mission multiplier is claimed here."
+      "text": "Configuration-specific range estimates use measured power and an assumed battery capacity."
     }
   ],
   "media": [
     {
-      "id": "s11-media14",
-      "label": "Hardware experiment · field flight tests",
-      "caption": "Trimodal UAV field evaluation by Afonso Vale, Meysam Basiri and Frederico Afonso, IROS 2025.",
-      "description": "A real UAV is shown in flight configurations with on-screen operating-mode labels."
+      "id": "s11-media13",
+      "label": "Design animation",
+      "caption": "Design animation showing the trimodal UAV’s modular mechanical configuration.",
+      "description": "A CAD/design visualization shows the platform’s mechanical configuration."
     },
     {
       "id": "s11-media16",
@@ -73,10 +73,10 @@
       "description": "Field footage shows supported ground motion and changes between operating conditions."
     },
     {
-      "id": "s11-media13",
-      "label": "Design animation",
-      "caption": "An animation explaining the platform configuration; this is not flight footage.",
-      "description": "A CAD/design visualization shows the platform’s mechanical configuration."
+      "id": "s11-media14",
+      "label": "Hardware experiment · field flight tests",
+      "caption": "Trimodal UAV field evaluation by Afonso Vale, Meysam Basiri and Frederico Afonso, IROS 2025.",
+      "description": "A real UAV is shown in flight configurations with on-screen operating-mode labels."
     }
   ],
   "relatedSlugs": [

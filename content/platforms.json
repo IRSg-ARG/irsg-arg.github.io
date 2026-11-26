@@ -80,9 +80,8 @@
     "heading": "A platform for your next experiment",
     "text": "We welcome collaborations on aerial platforms, custom sensing configurations and joint experiments. Get in touch to discuss what your research needs."
   },
-  "sourceReference": "S12: the platform images and accompanying narrative supplied by Meysam Basiri on 10 November 2026.",
+  "sourceReference": "S12: the platform images and accompanying narrative supplied by Meysam Basiri on 10 November 2026. Author clarification, 12 November 2026: the F450/QAV250-labelled images represent custom versions; descriptive captions remain until preferred names/details are provided.",
   "editorQuestions": [
-    "Confirm preferred names for the unnamed platform configurations. Current captions describe the visible hardware without inferring performance, availability or a unique platform count.",
-    "The embedded alternative text references F450 and QAV250 commercial airframes for two images. Confirm preferred attribution and custom-integration descriptions; do not imply every base airframe is an original group design."
+    "Confirm preferred names for the unnamed platform configurations. Current captions describe the visible hardware without inferring performance, availability or a unique platform count."
   ]
 }

@@ -4,7 +4,8 @@ All 23 catalogue projects are represented. Published records use the current cit
 
 ## Reliable onboard LiDAR-inertial localization
 
-- If adding numerical LIO results or comparison plots, retain the MARS-LVIG Featureless benchmark, metric definitions and baseline. The slide-8 spoken attribution of the percentage reduction to the golf course conflicts with the paper-supported information sheet.
+- Resolved on 26 November by direct author clarification: the Quinta do Peru golf-course evaluation in Setúbal reports about 62% lower mean pose error against FAST-LIO2 with around 4% additional computation. U09 and U10 provide the test-site/platform and map images; the proposed map is left and FAST-LIO2 right. This author update supersedes the earlier brief's conflicting benchmark/location attribution.
+- John Lewis Devassy is credited for the main onboard mapping video. The former explanatory illustration is no longer selected for this page.
 
 ## Semi-cooperative LiDAR/inertial relative localization
 
@@ -68,6 +69,7 @@ All 23 catalogue projects are represented. Published records use the current cit
 
 - Obtain the current manuscript, exact author list and submission/publication status before adding a publication record.
 - Hold s11-media42 and the slide-41 result material until the numerical baselines and experimental conditions are verified.
+- The author supplied a new public video on 26 November (U08), combining large-maze simulation comparisons and outdoor UAV experiments. It replaces the main diagram. The original MP4 is preserved; its poster is a genuine frame. No provisional numerical speedup is repeated in page text.
 - The presentation’s computation-speedup and real-flight time claims are intentionally omitted from public copy; confirm CPU implementation/hardware comparison, flight baseline and time-to-95%-coverage endpoint before using them.
 - The page’s people list follows the supplied project catalogue and is a research-contributor list, not a verified manuscript author order.
 

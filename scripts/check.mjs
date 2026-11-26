@@ -31,6 +31,8 @@ for(const [file,html] of pages){
   assert(html.includes('href="#main"'),'Skip link missing: '+relative);
   assert(!/\{\{[A-Z_]+\}\}/.test(html),'Unrendered template token: '+relative);
   assert(!/Siemens|Gorilla Tag|under review|verification pending|28×|9\.39 min/i.test(html),'Unapproved editorial content: '+relative);
+  assert(!/the same slide|slide (?:number )?\d+|not the acoustic|inventoried in the presentation|supplied (?:clip|video|experiment|demonstration|research catalogue)|group[’']s presentation/i.test(html),'Internal editorial commentary in public copy: '+relative);
+  assert(html.includes('media/logos/isr-lisboa.png')&&html.includes('media/logos/irsg.jpeg'),'Institutional branding missing: '+relative);
   for(const image of html.matchAll(/<img\b[^>]*>/g))assert(/\balt="[^"]+"/.test(image[0]),'Image needs alt text: '+relative);
   for(const video of html.matchAll(/<video\b[^>]*>/g)){
     assert(/\bcontrols\b/.test(video[0])&&!/\bautoplay\b/.test(video[0]),'Video must have visitor controls: '+relative);
@@ -106,17 +108,30 @@ for(const p of projects){
   assert(research.themes.some(t=>t.id===p.themeId),'Project has no valid research theme: '+p.slug);
   assert(sitemap.includes(origin+base+'/research/'+p.slug+'/'),'Project missing from sitemap: '+p.slug);
   assert(researchHtml.includes('href="'+p.slug+'/"'),'Project not linked from research index: '+p.slug);
+  const projectHtml=fs.readFileSync(path.join(directory,'research',p.slug,'index.html'),'utf8');
+  const contributorCards=[...projectHtml.matchAll(/<article class="author-card"[^>]*>([\s\S]*?)<\/article>/g)];
+  assert(contributorCards.length>0&&/<h3>Meysam Basiri<\/h3><p>Tenured Researcher, ISR<\/p>/.test(contributorCards.at(-1)?.[1]||''),'Meysam must be last in the project people section with his appointment: '+p.slug);
   if(p.type!=='catalogue')continue;
   assert(p.problem?.paragraphs.length&&p.approach?.paragraphs.length&&p.evidence?.length&&p.sourceReferences?.length,'Project content or provenance missing: '+p.slug);
+  for(const id of p.primaryMediaIds||[p.primaryMediaId].filter(Boolean))assert(p.media.some(item=>item.id===id),'Primary media missing from project selection: '+p.slug+' / '+id);
   for(const id of p.publicationIds)assert(pubs.some(pub=>pub.id===id),'Unknown project publication '+id);
   assert(p.status!=='Published research'||p.publicationIds.length>0,'Published project needs a publication: '+p.slug);
   for(const selected of p.media){
     const asset=media.find(m=>m.id===selected.id);
     assert(asset&&selected.caption&&selected.description,'Project media missing context: '+p.slug+' / '+selected.id);
     if(asset?.experimentType==='simulation')assert(/simulation/i.test(selected.label),'Simulation footage mislabeled: '+p.slug+' / '+selected.id);
+    if(asset?.experimentType==='simulation and real experiment')assert(/simulation/i.test(selected.label)&&/outdoor|hardware|real/i.test(selected.label),'Mixed simulation/hardware footage mislabeled: '+p.slug+' / '+selected.id);
     if(/concept|design animation|explanatory animation/.test(asset?.experimentType||''))assert(/concept|design|explanatory|illustration/i.test(selected.label),'Concept/illustration label missing: '+p.slug+' / '+selected.id);
   }
 }
+const projectHtmlFor=slug=>fs.readFileSync(path.join(directory,'research',slug,'index.html'),'utf8');
+const primarySection=slug=>projectHtmlFor(slug).match(/<section id="media"[\s\S]*?<\/section>/)?.[0]||'';
+assert(primarySection('marginal-gain').includes('marginal-gain-comparison.mp4'),'Marginal-gain video is not the highlight');
+assert(primarySection('lidar-inertial-odometry').includes('onboard-lidar-mapping.mp4')||primarySection('lidar-inertial-odometry').includes(media.find(m=>m.id==='s11-media1').path),'John’s LiDAR video is not the highlight');
+assert(!projectHtmlFor('lidar-inertial-odometry').includes(media.find(m=>m.id==='s11-image41').path),'Old LiDAR explanatory animation returned');
+assert(primarySection('trimodal-uav').includes(media.find(m=>m.id==='s11-media13').path),'Trimodal design animation is not the highlight');
+const energyPrimary=primarySection('energy-aware-search');
+assert(energyPrimary.includes('class="project-primary-pair"')&&(energyPrimary.match(/<figure\b/g)||[]).length===2,'Energy-aware planning figures must share the top media section');
 const studentRecords=read('content/students.json').records;
 assert(new Set(studentRecords.map(s=>s.id)).size===studentRecords.length,'Duplicate supervision records');
 assert(studentRecords.every(s=>s.name&&s.topic&&s.source_reference&&['current','previous'].includes(s.status)),'Supervision record missing provenance or status');

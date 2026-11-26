@@ -70,8 +70,11 @@ function video(id,route,label,descriptionId){
 const brandIcon='<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="12" fill="#124d81"/><g fill="none" stroke="#fff" stroke-width="2.3"><path d="M21 21l22 22M43 21L21 43"/><circle cx="18" cy="18" r="8"/><circle cx="46" cy="18" r="8"/><circle cx="18" cy="46" r="8"/><circle cx="46" cy="46" r="8"/><circle cx="32" cy="32" r="5"/></g></svg>';
 function brand(route){return '<a class="brand" href="'+h(link(route,''))+'" aria-label="Aerial Robotics and Multi Drone Systems homepage">'+brandIcon+'<span><span class="brand-name">Aerial Robotics</span><span class="brand-subtitle">MULTI DRONE SYSTEMS · ISR-LISBOA</span></span></a>';}
 function header(route){return '<header class="site-header"><div class="wrap header-inner">'+brand(route)+'<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">Menu <span aria-hidden="true">☰</span></button><nav id="primary-navigation" class="site-nav" aria-label="Primary">'+site.nav.map(n=>'<a href="'+h(n.href?link(route,n.href):route?link(route,'')+'#'+n.anchor:'#'+n.anchor)+'"'+(n.href===route?' aria-current="page"':'')+'>'+h(n.label)+'</a>').join('')+'<a class="nav-join" href="'+h(route?link(route,'')+'#join':'#join')+'">Work with us <span aria-hidden="true">↗</span></a></nav></div></header>';}
+function institutionalLogos(route,compact=false){
+  return '<div class="affiliation-logos'+(compact?' is-compact':'')+'" role="group" aria-label="Research affiliations"><span class="institution-logo logo-tecnico">'+image('s11-image87',route,{alt:'Técnico Lisboa'})+'</span><span class="institution-logo logo-isr">'+image('u07-isr-logo',route)+'</span><span class="institution-logo logo-irsg">'+image('u06-irsg-logo',route)+'</span></div>';
+}
 function footer(route){
-  return '<footer id="contact" class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-identity">'+brand(route)+'<p>'+h(site.fullName)+'<br>'+h(site.institution)+' · '+h(site.university)+'</p></div><div class="footer-contact"><a href="mailto:'+h(site.email)+'">'+h(site.email)+'</a><p>'+h(site.contact.address)+'</p></div></div><div class="footer-bottom"><details class="media-credit"><summary>Research media & credits</summary><p>Research photographs, portraits and video recordings supplied by Meysam Basiri. The homepage photograph shows the group’s custom UAV with onboard 3D LiDAR, used in exploration and perception research with John Lewis Devassy, Nivand Khosravi and Niusha Khosravi. It is a platform photograph, not evidence of a specific paper’s results. Trimodal field footage is credited to Afonso Vale, Meysam Basiri and Frederico Afonso (IROS 2025). Simulation, hardware and explanatory animations are labelled in context. Other portraits follow the supplied acknowledgment mapping.</p></details><div class="footer-links"><a href="'+h(link(route,'students/'))+'">Students & alumni</a><a href="'+h(link(route,'publications/'))+'">Publications</a><a href="'+h(site.github)+'">GitHub ↗</a><a href="'+h(site.contact.orcid)+'">Meysam Basiri · ORCID ↗</a></div></div></div></footer>';
+  return '<footer id="contact" class="site-footer"><div class="wrap"><div class="footer-main"><div class="footer-identity">'+brand(route)+'<p>'+h(site.fullName)+'<br>'+h(site.institution)+' · '+h(site.university)+'</p></div><div class="footer-contact"><a href="mailto:'+h(site.email)+'">'+h(site.email)+'</a><p>'+h(site.contact.address)+'</p></div></div><div class="footer-affiliations">'+institutionalLogos(route,true)+'</div><div class="footer-bottom"><details class="media-credit"><summary>Research media & credits</summary><p>Research photos and videos are provided by Meysam Basiri and credited to the researchers on each project page.</p></details><div class="footer-links"><a href="'+h(link(route,'students/'))+'">Students & alumni</a><a href="'+h(link(route,'publications/'))+'">Publications</a><a href="'+h(site.github)+'">GitHub ↗</a><a href="'+h(site.contact.orcid)+'">Meysam Basiri · ORCID ↗</a></div></div></div></footer>';
 }
 function join(){return '<section id="join" class="join-section" aria-labelledby="join-title"><div class="wrap join-inner"><div><p class="eyebrow">STUDENTS & COLLABORATORS</p><h2 id="join-title">'+h(home.join.heading)+'</h2></div><div><p>'+h(home.join.text)+'</p><a class="button" href="mailto:'+h(site.email)+'">'+h(site.email)+' <span aria-hidden="true">↗</span></a></div></div></section>';}
 function venue(p){
@@ -87,7 +90,7 @@ function personCard(id,route,author=false){
   const p=personById(id);
   const collaborator=p.displayContext.toLowerCase().endsWith('collaborator');
   const portrait=p.portrait?image(p.portrait,route,{alt:'Portrait of '+p.name}):'<div class="initials" aria-hidden="true">'+h(p.initials||p.name.split(' ').map(s=>s[0]).slice(0,2).join(''))+'</div>';
-  return '<article class="'+(author?'author-card':'person-card'+(collaborator?' is-collaborator':''))+'"'+(author?' id="author-'+h(p.id)+'"':'')+'>'+portrait+'<div>'+(collaborator&&!author?'<p class="collaborator-label">'+h(p.displayContext.toUpperCase())+'</p>':'')+'<h3>'+h(p.name)+'</h3><p>'+h(author?'Publication author':p.appointment||p.interest)+'</p></div></article>';
+  return '<article class="'+(author?'author-card':'person-card'+(collaborator?' is-collaborator':''))+'"'+(author?' id="author-'+h(p.id)+'"':'')+'>'+portrait+'<div>'+(collaborator&&!author?'<p class="collaborator-label">'+h(p.displayContext.toUpperCase())+'</p>':'')+'<h3>'+h(p.name)+'</h3><p>'+h(author?(p.appointment||'Publication author'):p.appointment||p.interest)+'</p></div></article>';
 }
 function page(route,title,description,body,options={}){
   const og=mediaById(options.mediaId||home.hero.mediaId);
@@ -121,30 +124,34 @@ function projectContributor(name,route,index){
 }
 function projectFigure(item,route,id,primary=false){
   const m=mediaById(item.id),body=m.type==='video'?video(m.id,route,m.title,id):image(m.id,route,{eager:primary});
-  return '<figure class="project-media-item'+(primary?' is-primary':'')+'"><p class="eyebrow">'+h(item.label)+'</p><div class="project-media-frame">'+body+'</div><figcaption id="'+id+'">'+h(item.caption)+'</figcaption><details class="visual-description"><summary>Visual description</summary><p>'+h(item.description)+'</p>'+(m.audio&&m.audio.includes('retained')?'<p>This recording retains its source audio. Playback and volume are controlled by the visitor.</p>':'')+'</details></figure>';
+  return '<figure class="project-media-item'+(primary?' is-primary':'')+'"><p class="eyebrow">'+h(item.label)+'</p><div class="project-media-frame">'+body+'</div><figcaption id="'+id+'">'+h(item.caption)+'</figcaption><details class="visual-description"><summary>Visual description</summary><p>'+h(item.description)+'</p></details></figure>';
 }
+function meysamLast(values){return [...values.filter(value=>!['Meysam Basiri','meysam-basiri'].includes(value)),...values.filter(value=>['Meysam Basiri','meysam-basiri'].includes(value))];}
 function catalogueProject(p,route){
-  const theme=themeFor(p),primary=p.media.find(m=>m.id===p.primaryMediaId),other=p.media.filter(m=>m.id!==p.primaryMediaId);
+  const theme=themeFor(p),primaryIds=p.primaryMediaIds||[p.primaryMediaId].filter(Boolean),primary=primaryIds.map(id=>p.media.find(m=>m.id===id)).filter(Boolean),other=p.media.filter(m=>!primaryIds.includes(m.id)),contributors=meysamLast(p.people);
+  const primaryHeading=p.mediaHeading||(primary.length&&mediaById(primary[0].id).type==='video'?'See the work in motion.':'A closer look.');
+  const primaryFigures=primary.map((item,i)=>projectFigure(item,route,primary.length===1?'primary-media-caption':'primary-media-caption-'+i,true)).join('');
+  const primarySection=primary.length?'<section id="media" class="project-experiment wrap" aria-labelledby="project-media-title"><div class="media-heading"><h2 id="project-media-title">'+h(primaryHeading)+'</h2></div>'+(primary.length>1?'<div class="project-primary-pair">'+primaryFigures+'</div>':primaryFigures)+'</section>':'';
   const paper=p.publicationIds.length?pubById(p.publicationIds[0]):null;
   const publicationSection=paper?'<section id="publications" class="wrap section-space project-publications" aria-labelledby="project-papers-title"><p class="eyebrow">PUBLICATIONS & RESOURCES</p><h2 id="project-papers-title">Read the work.</h2><div class="publication-list">'+p.publicationIds.map(id=>publication(pubById(id),route)).join('')+'</div></section>':'<section class="wrap section-space project-publications" aria-labelledby="project-contact-title"><p class="eyebrow">RESEARCH IN PROGRESS</p><h2 id="project-contact-title">Discuss this research.</h2><p>This ongoing project forms part of our aerial robotics programme. Get in touch to discuss its research questions or potential collaboration.</p><a class="text-link" href="mailto:'+h(site.email)+'">Contact Meysam Basiri ↗</a></section>';
   return template('project-detail',{
     HOME:h(link(route,'')),RESEARCH:h(link(route,'research/')),THEME_LINK:h(link(route,'research/#theme-'+p.themeId)),THEME:h(theme?.title||p.theme),STATUS:h(p.status),TITLE:h(p.title),INTRODUCTION:h(p.introduction),
-    PEOPLE_LINKS:p.people.map((name,i)=>'<a href="#researcher-'+i+'">'+h(name)+'</a>').join(''),
+    PEOPLE_LINKS:contributors.map((name,i)=>'<a href="#researcher-'+i+'">'+h(name)+'</a>').join(''),
     PRIMARY_ACTION:paper?'<a class="button" href="'+h(paper.url)+'">Read the '+(p.publicationIds.length>1?'primary ':'')+'paper <span aria-hidden="true">↗</span></a>':'<a class="button" href="mailto:'+h(site.email)+'">Discuss the project <span aria-hidden="true">↗</span></a>',
-    MEDIA_NAV:primary?'<a href="#media">Research media</a>':'',PUBLICATION_NAV:paper?'<a href="#publications">Publications</a>':'',
-    PRIMARY_MEDIA:primary?'<section id="media" class="project-experiment wrap" aria-labelledby="project-media-title"><div class="media-heading"><h2 id="project-media-title">'+h(mediaById(primary.id).type==='video'?'See the work in motion.':'A closer look.')+'</h2></div>'+projectFigure(primary,route,'primary-media-caption',true)+'</section>':'',
+    MEDIA_NAV:primary.length?'<a href="#media">Research media</a>':'',PUBLICATION_NAV:paper?'<a href="#publications">Publications</a>':'',
+    PRIMARY_MEDIA:primarySection,
     PROBLEM_HEADING:h(p.problem.heading),PROBLEM_COPY:paragraphs(p.problem.paragraphs),METHOD_HEADING:h(p.approach.heading),METHOD_COPY:paragraphs(p.approach.paragraphs),
     METHOD_STEPS:p.approach.steps?.length?'<ol class="method-flow" aria-label="Research approach">'+p.approach.steps.map(s=>'<li><h3>'+h(s.title)+'</h3><p>'+h(s.text)+'</p></li>').join('')+'</ol>':'',
     EVIDENCE:p.evidence.map(e=>'<article class="evidence-card evidence-'+h(e.kind)+'"><p class="eyebrow">'+h({hardware:'Hardware',simulation:'Simulation',benchmark:'Benchmark',concept:'Concept',context:'Research context'}[e.kind])+'</p><h3>'+h(e.label)+'</h3><p>'+h(e.text)+'</p></article>').join(''),
     ADDITIONAL_MEDIA:other.length?'<div class="project-media-gallery">'+other.map((m,i)=>projectFigure(m,route,'additional-media-caption-'+i)).join('')+'</div>':'',
-    PEOPLE:p.people.map((name,i)=>projectContributor(name,route,i)).join(''),PUBLICATIONS:publicationSection,
+    PEOPLE:contributors.map((name,i)=>projectContributor(name,route,i)).join(''),PUBLICATIONS:publicationSection,
     RELATED:p.relatedSlugs.map(slug=>projectCard(projectBySlug(slug),route)).join(''),JOIN:join()
   });
 }
 const homeBody=template('home',{
   HERO_EYEBROW:h(home.hero.eyebrow),HERO_TITLE:home.hero.lines.map(line=>'<span>'+h(line)+'</span>').join(''),
   HERO_SUMMARY:h(home.hero.summary),HERO_IMAGE:image(home.hero.mediaId,'',{eager:true}),
-  INSTITUTION_LOGO:image('s11-image87','',{alt:'Técnico Lisboa'}),INTRO_HEADING:h(home.introduction.heading),INTRO_TEXT:h(home.introduction.text),
+  AFFILIATION_LOGOS:institutionalLogos(''),INTRO_HEADING:h(home.introduction.heading),INTRO_TEXT:h(home.introduction.text),
   FEATURED_EYEBROW:h(home.featured.eyebrow),FEATURED_HEADING:h(home.featured.heading),FEATURED_SUMMARY:h(home.featured.summary),
   PROJECT_LINK:h(link('',projectRoute)),FEATURED_VIDEO:video(home.featured.mediaId,'','Outdoor court exploration followed by a simulation comparison'),
   THEMES:home.themes.map((t,i)=>'<details class="theme-item" id="theme-'+h(t.id)+'"><summary><span class="theme-number">'+String(i+1).padStart(2,'0')+'</span><span><span class="theme-title">'+h(t.title)+'</span><span class="theme-summary">'+h(t.summary)+'</span></span><span class="theme-toggle" aria-hidden="true">+</span></summary><div class="theme-body"><p>'+h(t.example)+'</p><ul>'+t.projectSlugs.map(slug=>'<li><a href="'+h(link('','research/'+slug+'/'))+'">'+h(projectBySlug(slug).title)+'</a></li>').join('')+'</ul>'+(t.id==='multimodal'?'<a class="text-link" href="'+h(link('',mediaById(home.fieldFilmId).path))+'" data-open-dialog="flight-film">Watch trimodal field tests ↗</a>':'')+'</div></details>').join(''),
@@ -182,11 +189,11 @@ HARDWARE_SECTION:hardware?'<section class="hardware-results" aria-labelledby="ha
     VIDEO_DESCRIPTION:h(p.videoDescription),PROBLEM_HEADING:h(p.problem.heading),PROBLEM_COPY:paragraphs(p.problem.paragraphs),
     METHOD_HEADING:h(p.method.heading),METHOD_COPY:paragraphs(p.method.paragraphs),
     METHOD_STEPS:p.method.steps.map(step=>'<li><h3>'+h(step.title)+'</h3><p>'+h(step.text)+'</p></li>').join(''),
-    METHOD_MEDIA:p.method.mediaIds.map(id=>{const m=mediaById(id);return '<figure><p class="eyebrow">EXPLANATORY ANIMATION</p>'+video(id,route,m.title)+'<figcaption>'+h(m.caption)+' These animations explain the method rather than showing experimental trajectories.</figcaption></figure>';}).join(''),
+    METHOD_MEDIA:p.method.mediaIds.map(id=>{const m=mediaById(id);return '<figure><p class="eyebrow">EXPLANATORY ANIMATION</p>'+video(id,route,m.title)+'<figcaption>'+h(m.caption)+'</figcaption></figure>';}).join(''),
     SIMULATION_METRICS:sim.filter(r=>r.id!=='ablation').map(r=>'<article class="metric"><span class="metric-value">'+h(r.display)+'</span><h4>'+h(r.label)+'</h4><p>'+h(r.method)+'</p><p class="baseline">Baseline: '+h(r.baseline)+'</p></article>').join(''),
     ABLATION:ablation?'<strong>'+h(ablation.display)+'</strong><div><h4>'+h(ablation.label)+'</h4><p>Two-UAV simulation · '+h(ablation.method)+' compared with '+h(ablation.baseline)+', across tested court and forest scenarios.</p></div>':'',
     HARDWARE_TRIALS:hardware?hardware.value.map((seconds,i)=>'<div class="trial"><span>TRIAL '+(i+1)+'</span><p>'+seconds+'<small>s</small></p></div>').join(''):'',
-    AUTHORS:p.authorIds.map(id=>personCard(id,route,true)).join(''),
+    AUTHORS:meysamLast(p.authorIds).map(id=>personCard(id,route,true)).join(''),
     PAPER_TITLE:h(paper.title),PAPER_AUTHORS:h(paper.authors.join(', ')),PAPER_VENUE:venue(paper),PAPER_DOI:h(paper.doi),SUPPLEMENTARY_VIDEO:h(p.supplementaryVideo),
     BIBTEX:h(fs.readFileSync(path.join(root,'public/citations',paper.id+'.bib'),'utf8').trim()),
     RELATED:p.related.map(r=>{const publication=pubById(r.publicationId);return '<article class="related-card">'+image(r.mediaId,route)+'<p class="eyebrow">'+h(r.label)+'</p><h3>'+h(r.title)+'</h3><p>'+h(r.summary)+'</p><a class="text-link" href="'+h(r.projectSlug?link(route,'research/'+r.projectSlug+'/'):publication.url)+'">'+(r.projectSlug?'Explore the project':'Read the '+publication.year+' paper')+' ↗</a></article>';}).join(''),

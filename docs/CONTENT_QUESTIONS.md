@@ -1,4 +1,4 @@
-# Content questions after the 10 November 2026 update
+# Content questions after the 26 November 2026 update
 
 - The user will check the student directory for missing names later. The current version contains 47 supervision records for 46 people, from the public academic profile, presentation and user corrections. It is not a claim of independent enrollment verification.
 - Confirm programme levels for older research placements where the CV gives no degree. They are listed separately rather than assigned a Master’s or Bachelor’s degree.
@@ -22,4 +22,10 @@ Manuel Brito’s current thesis title is recorded in the student directory. A de
 
 ## Aerial platforms page
 
-All 14 platform images from the newly supplied platforms.pptx are included. Preferred names and custom-integration details for the unnamed configurations can be added later. Two embedded alternative-text fields refer to F450 and QAV250 commercial airframes; current public captions describe the pictures without claiming that every base airframe is an original group design. The user was asked for preferred attribution. This does not block the gallery or the user-confirmed account of design/build experience.
+All 14 platform images from platforms.pptx are included. On 12 November the user confirmed the F450 and QAV250 configurations are custom versions and will provide names or details later. Preferred platform names and integration descriptions remain optional additions; the question about commercial-airframe attribution is resolved.
+
+## November branding and project-media update
+
+Resolved by the author's 26 November clarification: the LiDAR-inertial page now attributes the approximately 62% reduction in mean pose error and approximately 4% computation increase against FAST-LIO2 to the Quinta do Peru outdoor evaluation. The supplied maps show the proposed method on the left and FAST-LIO2 on the right. This direct clarification supersedes the earlier brief's unresolved benchmark/location attribution.
+
+The new marginal-gain video is approved for the public page and labelled as simulation and outdoor experiments. A final manuscript and exact author list are still needed before adding its publication record; no provisional numerical gain is repeated in page text.

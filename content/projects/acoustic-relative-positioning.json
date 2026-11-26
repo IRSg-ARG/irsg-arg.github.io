@@ -53,20 +53,20 @@
     {
       "label": "Leader–follower hardware demonstration",
       "kind": "hardware",
-      "text": "The supplied experiment shows acoustic leader following using onboard sensing. The demonstration is attributed to the historical sound-based work, not to the later LiDAR localization methods."
+      "text": "The historical sound-based experiment demonstrates acoustic leader following using onboard sensing."
     },
     {
       "label": "A sequence of published methods",
       "kind": "context",
-      "text": "The linked 2013, 2014 and 2016 publications document distinct contributions to acoustic relative positioning and bearing estimation. Their results are kept with the corresponding papers rather than merged into a single performance claim."
+      "text": "The 2013, 2014 and 2016 publications develop acoustic relative positioning and bearing estimation through distinct formulations and evaluations."
     }
   ],
   "media": [
     {
       "id": "s11-media2",
       "label": "Real experiment · acoustic leader following",
-      "caption": "Historical acoustic leader–follower positioning using known sound signals and onboard microphones. The supplied clip retains its original audio.",
-      "description": "A follower aerial robot uses sound from a leader to maintain relative awareness and follow it. This is the acoustic demonstration on the left of slide 9, separate from the LiDAR experiment shown alongside it."
+      "caption": "Historical acoustic leader–follower positioning using known sound signals and onboard microphones, with original audio.",
+      "description": "A follower aerial robot uses sound from a leader to maintain relative awareness and follow it."
     }
   ],
   "relatedSlugs": [

@@ -28,7 +28,7 @@
     "paragraphs": [
       "The target UAV shares its IMU measurements and attitude estimate. The observing UAV combines those messages with its own inertial measurements and sparse onboard LiDAR detections.",
       "A 9-DOF dual-IMU extended Kalman filter propagates relative motion during observation gaps and corrects the relative position and velocity estimate when valid detections return.",
-      "Related publications investigate adaptive LiDAR tracking and detection under extreme sparsity. Their separate experiments complement the dual-IMU study; they are not interchangeable evaluations of the same estimator."
+      "Related publications investigate adaptive LiDAR tracking and detection under extreme sparsity, complementing the dual-IMU relative-localization study."
     ],
     "steps": [
       {
@@ -53,17 +53,17 @@
     {
       "label": "Outdoor dual-IMU comparison",
       "kind": "hardware",
-      "text": "Across 13 outdoor flight segments with 3–30 m separation, the 9-DOF dual-IMU model reduced relative-position RMSE from 3.96 m to 1.43 m against a constant-velocity, non-cooperative baseline. This comparison concerns the reported outdoor dataset."
+      "text": "Across 13 outdoor flight segments with 3–30 m separation, the 9-DOF dual-IMU model reduced relative-position RMSE from 3.96 m to 1.43 m against a constant-velocity, non-cooperative baseline."
     },
     {
       "label": "Intermittent observation conditions",
       "kind": "hardware",
-      "text": "Valid detections occurred in 13–41% of LiDAR scans in these experiments, with observation gaps reaching 11 seconds. These are recorded experimental conditions, rather than universal specifications of the sensor."
+      "text": "In these experiments, valid detections occurred in 13–41% of LiDAR scans, with observation gaps reaching 11 seconds."
     },
     {
       "label": "Related detection and filtering studies",
       "kind": "context",
-      "text": "The adaptive-filtering and severe-sparsity papers address complementary parts of UAV-to-UAV sensing. Their publication links retain their own evaluation settings and author order."
+      "text": "The adaptive-filtering and severe-sparsity studies address complementary parts of UAV-to-UAV sensing under their respective evaluation conditions."
     }
   ],
   "media": [
@@ -76,14 +76,14 @@
     {
       "id": "s11-media3",
       "label": "Real experiment · UAV-to-UAV LiDAR overview",
-      "caption": "An overview of the compact-LiDAR UAV-to-UAV flight work, presented separately from the acoustic demonstration on the same slide.",
-      "description": "Real outdoor UAV-to-UAV flight footage provides context for sparse LiDAR sensing. It is the LiDAR demonstration from slide 9, not the acoustic leader-following clip."
+      "caption": "An overview of compact-LiDAR UAV-to-UAV flight experiments.",
+      "description": "Outdoor UAV-to-UAV flight footage illustrates sparse compact-LiDAR sensing."
     },
     {
       "id": "s11-image48",
       "label": "Research platform photograph",
       "caption": "UAV platforms presented with the relative-localization research.",
-      "description": "A supplied photograph of the relative-localization research platforms."
+      "description": "Photograph of the relative-localization research platforms."
     }
   ],
   "relatedSlugs": [

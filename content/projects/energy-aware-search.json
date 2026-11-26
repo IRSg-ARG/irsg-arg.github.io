@@ -26,8 +26,7 @@
     "heading": "Choose starting points and trajectories together.",
     "paragraphs": [
       "The planner receives a target-likelihood map, prohibited regions, vehicle energy budgets and a sensing-performance model. It jointly chooses a release position and search path for each UAV.",
-      "Offline simulated-annealing optimization balances search value with travel and sensing constraints. Coordinating the paths helps distribute the team across promising regions while limiting unnecessary overlap.",
-      "The publication programme includes the air-dropped multi-UAV planning study and a related information-oriented, energy-aware small-UAV path-planning contribution. Their exact records are listed separately below."
+      "Offline simulated-annealing optimization balances search value with travel and sensing constraints. Coordinating the paths helps distribute the team across promising regions while limiting unnecessary overlap."
     ],
     "steps": [
       {
@@ -50,21 +49,21 @@
   },
   "evidence": [
     {
-      "label": "Offline planning example",
+      "label": "Five-UAV deployment and search",
       "kind": "simulation",
-      "text": "The presentation illustrates a computed five-UAV deployment and search plan, including prior target likelihood and prohibited regions. It is an offline optimization example, not an actual aerial deployment trial."
+      "text": "Offline optimization computes deployment positions and search paths from prior target likelihood, prohibited regions and UAV energy budgets."
     },
     {
-      "label": "Constraint-dependent outcome",
+      "label": "Information and energy constraints",
       "kind": "context",
-      "text": "The path allocation depends on the specified prior, sensing model and energy budgets. The figures do not establish a general detection probability or hardware endurance result."
+      "text": "The planner allocates search effort according to the target prior, sensing model and available energy."
     }
   ],
   "media": [
     {
       "id": "s11-image92",
       "label": "Computed plan · offline optimization",
-      "caption": "A five-UAV release and search plan from José Bento’s research. This is a planning visualization, not flight data.",
+      "caption": "Computed five-UAV release positions and search trajectories. Research: José Bento.",
       "description": "A diagram shows computed search trajectories and release locations across a constrained search area."
     },
     {
@@ -92,5 +91,10 @@
     "The five-UAV figure uses an illustrative energy budget in abstract units. It is not presented as a measured battery capacity or hardware endurance result."
   ],
   "type": "catalogue",
-  "themeId": "deployment"
+  "themeId": "deployment",
+  "primaryMediaIds": [
+    "s11-image91",
+    "s11-image92"
+  ],
+  "mediaHeading": "Planning inputs and search paths"
 }

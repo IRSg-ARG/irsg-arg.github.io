@@ -45,12 +45,12 @@
     {
       "label": "Physical prototype",
       "kind": "hardware",
-      "text": "The supplied experiments demonstrate propeller-driven rolling, ramp motion and the platform’s surface/flight capabilities. These are genuine prototype tests."
+      "text": "Physical experiments demonstrate propeller-driven rolling, ramp motion, and the platform’s surface and flight capabilities."
     },
     {
-      "label": "Scope of the demonstrations",
+      "label": "Prototype test conditions",
       "kind": "context",
-      "text": "The clips illustrate particular operating conditions. They do not establish a universal energy saving or mission endurance multiplier."
+      "text": "The prototype is evaluated in indoor rolling, ramp and surface/flight tests."
     }
   ],
   "media": [
@@ -70,7 +70,7 @@
       "id": "s11-media7",
       "label": "Hardware experiment · surface and flight",
       "caption": "A further physical demonstration of the rolling–flying platform.",
-      "description": "The prototype is shown in a surface/flight test; this footage is separate from the simulation also inventoried in the presentation."
+      "description": "The physical prototype is shown in a surface/flight test."
     }
   ],
   "relatedSlugs": [

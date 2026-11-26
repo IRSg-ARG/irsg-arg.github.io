@@ -64,3 +64,22 @@
 @media(max-width:850px){.platforms-intro-grid{grid-template-columns:1fr;gap:25px;margin-top:28px}.platforms-intro h1{max-width:700px}.platforms-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px 18px}.platforms-gallery-heading{align-items:flex-start;flex-direction:column;gap:14px}.platforms-gallery-heading>p{max-width:600px}.platforms-research{gap:35px}.platforms-collaboration>.wrap{align-items:flex-start;flex-direction:column;gap:25px}}
 @media(max-width:640px){.platform-home-link{font-size:12px;margin-top:22px}.platforms-intro{padding-top:24px;padding-bottom:32px}.platforms-intro h1{font-size:44px;max-width:430px}.platforms-intro-grid{margin-top:26px;gap:24px}.platforms-deck{font-size:18px;line-height:1.7}.platforms-intro-copy>p+p{font-size:13px;margin-top:14px}.platforms-gallery-section{padding-block:30px 36px}.platforms-gallery-heading{margin-bottom:23px;gap:13px}.platforms-gallery-heading h2{font-size:28px}.platforms-gallery-heading>p{font-size:12px}.platforms-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 15px}.platform-figure figcaption{font-size:12px;gap:7px;line-height:1.55;margin-top:10px}.platform-image-number{font-size:8px}.platform-figure figcaption a{font-size:10px}.platforms-research{grid-template-columns:1fr;gap:25px;padding-block:35px}.platforms-research h2{font-size:29px}.platform-project-links{gap:12px}.platform-project-links a{font-size:13px}.platforms-collaboration{padding-block:33px}.platforms-collaboration h2{font-size:29px}.platforms-collaboration p:not(.eyebrow){font-size:13px}}
 @media print{.platforms-intro-grid,.platforms-research{display:block}.platforms-gallery{grid-template-columns:repeat(3,1fr)}.platform-figure{break-inside:avoid}.platforms-gallery-heading{display:block}.platforms-collaboration{display:none}.platform-photo{max-height:150px}}
+
+/* Original institutional artwork and related planning figures. */
+.affiliation-logos{display:flex;align-items:center;justify-content:flex-end;gap:34px;flex-shrink:0;max-width:100%}
+.institution-logo{display:block;flex-shrink:0}
+.institution-logo img{display:block;width:100%;height:auto;object-fit:contain}
+.logo-tecnico{width:143px}
+.logo-isr{width:220px}
+.logo-irsg{width:112px}
+.footer-affiliations{margin-top:30px;padding-top:25px;border-top:1px solid var(--line)}
+.affiliation-logos.is-compact{justify-content:flex-start;gap:28px}
+.is-compact .logo-tecnico{width:112px}
+.is-compact .logo-isr{width:165px}
+.is-compact .logo-irsg{width:82px}
+.project-primary-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.project-primary-pair figure{min-width:0;margin:0}
+.project-primary-pair img{width:100%;height:330px;object-fit:contain;background:var(--paper)}
+@media(max-width:1000px){.affiliation-logos{gap:24px}.affiliation .logo-tecnico{width:115px}.affiliation .logo-isr{width:175px}.affiliation .logo-irsg{width:90px}.project-primary-pair img{height:270px}}
+@media(max-width:850px){.affiliation{align-items:flex-start;flex-direction:column;gap:23px}.affiliation-logos{justify-content:flex-start}.affiliation .logo-tecnico{width:135px}.affiliation .logo-isr{width:210px}.affiliation .logo-irsg{width:105px}}
+@media(max-width:640px){.affiliation-logos,.affiliation-logos.is-compact{gap:18px;flex-wrap:wrap}.affiliation .logo-tecnico,.is-compact .logo-tecnico{width:85px}.affiliation .logo-isr,.is-compact .logo-isr{width:130px}.affiliation .logo-irsg,.is-compact .logo-irsg{width:72px}.footer-affiliations{margin-top:25px;padding-top:22px}.project-primary-pair{grid-template-columns:1fr;gap:28px}.project-primary-pair img{height:auto;max-height:380px}}

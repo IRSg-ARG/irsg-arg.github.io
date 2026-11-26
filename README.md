@@ -63,3 +63,7 @@ The delivery’s separate **CONTENT_AUDIT.md** records the original extraction a
 Follow [deployment](docs/DEPLOYMENT.md) for the selected organization repository, including the Pages setting required before the first workflow run. Follow [maintenance](docs/MAINTENANCE.md) to add a paper, person or project without editing the page layout.
 
 Do not copy the original PPTX, handoff ZIP, CV or research-source PDFs into this repository. This version selects compact media derivatives from the supplied handoff and preserves their hashes. Research media remain credited to their respective work; this delivery does not assign a new license to them.
+
+## November 2026 branding and media update
+
+The homepage and footer now show the supplied Técnico, ISR and IRSg artwork. The marginal-gain project highlights the new simulation/outdoor comparison video, the LiDAR project highlights John Lewis Devassy’s mapping video and the supplied golf-course images, and the trimodal page leads with its design animation. Energy-aware planning pairs its input and computed-path figures. All project people sections place Meysam Basiri last with his ISR appointment; publication author order is preserved. Public copy is written for website visitors, while extraction notes and unresolved source questions remain in private documentation.

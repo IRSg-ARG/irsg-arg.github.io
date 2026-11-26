@@ -51,17 +51,17 @@
     {
       "label": "Comparison in simulation",
       "kind": "simulation",
-      "text": "The published study compares FroShe with FAME and a greedy frontier-selection strategy. The multi-UAV comparisons evaluate coordination and completion behaviour; the animation is simulation evidence."
+      "text": "The published simulation study compares FroShe with FAME and a greedy frontier-selection strategy, evaluating multi-UAV coordination and completion behaviour."
     },
     {
       "label": "Outdoor forest-like exploration",
       "kind": "hardware",
-      "text": "The supplied film shows two X500 UAVs carrying Ouster OS1 LiDARs exploring a 600 m² forest-like environment with a 10 m sensing range. It demonstrates physical coordination under vegetation, occlusion and sensing noise."
+      "text": "The film shows two X500 UAVs carrying Ouster OS1 LiDARs exploring a 600 m² forest-like environment with a 10 m sensing range. It demonstrates physical coordination under vegetation, occlusion and sensing noise."
     },
     {
-      "label": "Different hardware scenarios",
+      "label": "Hardware scenarios",
       "kind": "hardware",
-      "text": "The source describes a one-UAV 400 m² scenario and a two-UAV 600 m² scenario. Because the areas differ, these demonstrations do not form a direct quantitative one-versus-two-UAV speed comparison."
+      "text": "Hardware demonstrations include a one-UAV 400 m² scenario and a two-UAV 600 m² scenario."
     }
   ],
   "media": [
@@ -69,13 +69,13 @@
       "id": "s11-media29",
       "label": "Outdoor hardware experiment",
       "caption": "Two UAVs coordinate exploration in a 600 m² forest-like outdoor environment.",
-      "description": "Silent outdoor footage shows two physical UAVs spreading their exploration across frontier regions. The hardware demonstration is separate from the simulation comparisons."
+      "description": "Silent outdoor footage shows two physical UAVs spreading their exploration across frontier regions."
     },
     {
       "id": "s11-image108",
       "label": "Simulation comparison",
       "caption": "FroShe compared with FAME and a greedy frontier-selection strategy in simulation.",
-      "description": "The animation compares simulated exploration behaviour. Its own scenario labels define the illustrated configuration; the outdoor video is a separate experiment."
+      "description": "The animation compares FroShe, FAME and a greedy frontier-selection strategy in simulation."
     }
   ],
   "relatedSlugs": [

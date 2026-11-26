@@ -117,7 +117,12 @@
     "s12-platform-11",
     "s12-platform-12",
     "s12-platform-13",
-    "s12-platform-14"
+    "s12-platform-14",
+    "u06-irsg-logo",
+    "u07-isr-logo",
+    "u08-marginal-gain-video",
+    "u09-lio-golfcourse-platform",
+    "u10-lio-map-comparison"
   ],
   "catalogueScope": {
     "projects": 23,
@@ -279,6 +284,41 @@
       "slides": 1,
       "platformImages": 14,
       "scope": "All 14 platform images, excluding the institutional slide header, for the custom aerial platforms page."
+    },
+    {
+      "id": "U06",
+      "type": "User-supplied group logo",
+      "date": "2026-11-26",
+      "file": "IRSg lgo.jpeg",
+      "sha256": "999d85755d15895f5b3be355111e398b383d8a427e757f1a42d3bfe9c7f73717"
+    },
+    {
+      "id": "U07",
+      "type": "User-supplied institutional logo",
+      "date": "2026-11-26",
+      "file": "ISR logo.png",
+      "sha256": "f5f6f0e261da4c9e4d2003034c02c1792a4eb663944ab0e9ae789e50f298e6b8"
+    },
+    {
+      "id": "U08",
+      "type": "User-supplied simulation and real experiment",
+      "date": "2026-11-26",
+      "file": "marginal gain page.mp4",
+      "sha256": "0d84bda8a84e959421af5ae0f165e3ac6757d4932b3f4fdf19170a682bbb6299"
+    },
+    {
+      "id": "U09",
+      "type": "User-supplied hardware experiment photograph",
+      "date": "2026-11-26",
+      "file": "golfcourse and uav.png",
+      "sha256": "297f264605dc6c2ada88524f3556be84b3611477563cce515eefd6c706c13eb4"
+    },
+    {
+      "id": "U10",
+      "type": "User-supplied hardware experiment reconstruction",
+      "date": "2026-11-26",
+      "file": "maps.png",
+      "sha256": "2455dbdb3af11aacf85c5ab450d0f2186d19463ef8505a17bbee2bb2ee4a9fc4"
     }
   ],
   "websiteCounts": {
@@ -287,7 +327,7 @@
     "archiveListings": 6,
     "supervisionRecords": 47,
     "peopleInSupervisionDirectory": 46,
-    "media": 94,
+    "media": 99,
     "projects": 23,
     "contentPages": 28,
     "platformImages": 14
@@ -347,5 +387,27 @@
     "excludes": "Slide branding image1.png",
     "coverage": "All 14 platform picture objects from the supplied slide. These are views/configurations, not a verified count of distinct custom airframe designs.",
     "originalDeckReextracted": false
+  },
+  "latestAuthorUpdate": {
+    "date": "2026-11-26",
+    "sourceIds": [
+      "U06",
+      "U07",
+      "U08",
+      "U09",
+      "U10"
+    ],
+    "scope": "Institutional logos, updated marginal-gain video, golf-course LiDAR evaluation and map labels, project presentation order and researcher role.",
+    "lioEvaluation": {
+      "location": "Quinta do Peru golf course, Setúbal",
+      "baseline": "FAST-LIO2",
+      "meanPoseErrorReductionApproxPercent": 62,
+      "computationIncreaseApproxPercent": 4,
+      "mapOrder": [
+        "proposed method",
+        "FAST-LIO2"
+      ],
+      "authority": "Direct author clarification in the user request; supersedes older brief attribution question."
+    }
   }
 }

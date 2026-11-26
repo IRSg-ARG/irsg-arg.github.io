@@ -25,7 +25,7 @@
     "heading": "Plan motion around the target and the view.",
     "paragraphs": [
       "A nonlinear model predictive controller generates smooth, feasible pursuit motions. Camera centring is part of the control objective, connecting the target's image position with how the UAV moves.",
-      "The cooperative formulation coordinates UAV positions to maintain a formation and useful viewing geometry. The published evaluation separates this multi-UAV simulation study from the physical single-UAV experiment."
+      "The cooperative formulation coordinates UAV positions to maintain a formation and useful viewing geometry. Evaluation combines a multi-UAV simulation study with a physical single-UAV pursuit experiment."
     ],
     "steps": [
       {
@@ -51,15 +51,15 @@
     {
       "label": "Single-UAV field experiment",
       "kind": "hardware",
-      "text": "The supplied outdoor demonstration uses one UAV. It supports the physical pursuit implementation without being presented as a hardware validation of cooperative team formation."
+      "text": "An outdoor experiment demonstrates the physical pursuit implementation with one UAV."
     }
   ],
   "media": [
     {
       "id": "s11-media46",
       "label": "Outdoor hardware experiment · one UAV",
-      "caption": "Single-UAV outdoor visual pursuit from João Matias's research. The multi-UAV formation evaluation is a separate simulation study.",
-      "description": "A physical UAV pursues a target outdoors. The clip illustrates the single-robot hardware experiment and does not show a cooperative multi-UAV hardware formation."
+      "caption": "Single-UAV outdoor visual pursuit from João Matias's research.",
+      "description": "A single physical UAV pursues a target outdoors."
     },
     {
       "id": "s11-image136",

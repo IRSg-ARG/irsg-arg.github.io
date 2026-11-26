@@ -29,7 +29,7 @@
     "paragraphs": [
       "The communication and motion awareness survey organizes approaches to this coupled problem. It provides a broader framework for understanding how aerial teams account for the network while coordinating motion.",
       "SpArC-NARTs plans coverage trajectories offline using simulated annealing. It accounts for energy, sensing uncertainty, prior information and expected radio performance, balancing exploration with opportunities for information exchange.",
-      "Inês Marques and Meysam Basiri’s connectivity-aware coverage paper is a separate contribution. It uses simulated annealing for multi-UAV coverage planning with connectivity considerations and retains its own authorship and publication record."
+      "Inês Marques and Meysam Basiri’s connectivity-aware coverage paper uses simulated annealing for multi-UAV coverage planning with connectivity considerations."
     ],
     "steps": [
       {
@@ -50,12 +50,12 @@
     {
       "label": "Published research framework",
       "kind": "context",
-      "text": "The project includes a published survey, the SpArC-NARTs coverage-planning framework and a distinct connectivity-aware coverage contribution. Their publication records and authors remain separate."
+      "text": "The research brings together a communication and motion awareness survey, the SpArC-NARTs coverage-planning framework and connectivity-aware multi-UAV coverage planning."
     },
     {
       "label": "Conceptual communication example",
       "kind": "concept",
-      "text": "The supplied animation illustrates how temporarily disconnected UAVs can create opportunities to exchange information. It is an explanatory concept, rather than a measured or optimized SpArC-NARTs trajectory."
+      "text": "The concept animation illustrates how temporarily disconnected UAVs can create opportunities to exchange information during coverage."
     }
   ],
   "media": [
@@ -63,7 +63,7 @@
       "id": "s11-media43",
       "label": "Concept animation",
       "caption": "An explanatory example of coverage and intermittent information exchange.",
-      "description": "The animation illustrates UAV paths, temporary disconnection and information-exchange opportunities. It does not show an actual optimized SpArC-NARTs result."
+      "description": "A concept animation illustrates UAV paths, temporary disconnection and opportunities for information exchange."
     }
   ],
   "relatedSlugs": [
