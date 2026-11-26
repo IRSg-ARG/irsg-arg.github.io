@@ -161,7 +161,7 @@ const homeBody=template('home',{
   PEOPLE:home.contributorIds.filter(id=>!personById(id).displayContext.toLowerCase().endsWith('collaborator')).map(id=>personCard(id,'')).join(''),
   COLLABORATORS:home.contributorIds.filter(id=>personById(id).displayContext.toLowerCase().endsWith('collaborator')).map(id=>personCard(id,'')).join(''),JOIN:join(),FLIGHT_VIDEO:video(home.fieldFilmId,'','Real field tests of the trimodal UAV')
 });
-fs.writeFileSync(path.join(output,'index.html'),page('',site.name+' | ISR-Lisboa',home.description,homeBody));
+fs.writeFileSync(path.join(output,'index.html'),page('',home.metaTitle,home.description,homeBody));
 const routes=[''];
 for(const p of projects){
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug))throw Error('Invalid project slug');
