@@ -65,6 +65,8 @@ S12 assets were extracted only from the newly supplied platforms.pptx. The origi
 
 ## Add a project without changing layout
 
+The header and footer subtitle come from `content/site.json` / `brandSubtitle`; preserve the preferred capitalization of IRSg. Sources U11/U12 register the author-supplied recovery and moving-platform landing videos. Keep graph-policy training labelled as simulation and the normal tracking/recovery recordings labelled as hardware, regardless of their page order.
+
 For two related highlight images, set `primaryMediaIds` to their IDs in display order and optionally set `mediaHeading`. Both IDs must occur in `media`. The figures share a row on desktop and stack on narrow screens; `primaryMediaId` still controls the research-index cover.
 
 Project people cards place Meysam Basiri last and display his appointment, `Tenured Researcher, ISR`. This is a display choice only: retain exact publication author order in `content/publications.json` and all citation exports.

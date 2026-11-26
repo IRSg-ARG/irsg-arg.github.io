@@ -319,6 +319,20 @@
       "date": "2026-11-26",
       "file": "maps.png",
       "sha256": "2455dbdb3af11aacf85c5ab450d0f2186d19463ef8505a17bbee2bb2ee4a9fc4"
+    },
+    {
+      "id": "U11",
+      "type": "User-supplied experimental video",
+      "date": "2026-11-26",
+      "file": "drops.mp4",
+      "sha256": "d1564e305c4ce8051db62b75ba527ea0c3ce78d74a4e938eb5a0c5e83fc2809c"
+    },
+    {
+      "id": "U12",
+      "type": "User-supplied experimental video",
+      "date": "2026-11-26",
+      "file": "mobile landing.mp4",
+      "sha256": "0128478eac54bbd434f7e50b33828ca4de259b00d265ac52f06b5a4577599cbc"
     }
   ],
   "websiteCounts": {
@@ -327,7 +341,7 @@
     "archiveListings": 6,
     "supervisionRecords": 47,
     "peopleInSupervisionDirectory": 46,
-    "media": 99,
+    "media": 101,
     "projects": 23,
     "contentPages": 28,
     "platformImages": 14
@@ -409,5 +423,14 @@
       ],
       "authority": "Direct author clarification in the user request; supersedes older brief attribution question."
     }
+  },
+  "recoveryLandingUpdate": {
+    "date": "2026-11-26",
+    "sourceIds": [
+      "U11",
+      "U12"
+    ],
+    "originalBytesRetained": true,
+    "scope": "Parallel graph-policy training simulation promoted to the main highlight, normal tracking and new drop-recovery hardware video paired below, moving-platform landing hardware video added, IRSg appended to the sitewide brand subtitle."
   }
 }

@@ -2824,5 +2824,57 @@
     "sourceHashes": {
       "media/images/lio-map-comparison.png": "2455dbdb3af11aacf85c5ab450d0f2186d19463ef8505a17bbee2bb2ee4a9fc4"
     }
+  },
+  {
+    "id": "u11-graph-policy-drops",
+    "title": "Graph-policy aggressive recovery: outdoor drop experiments",
+    "type": "video",
+    "path": "media/videos/graph-policy-recovery-drops.mp4",
+    "poster": "media/posters/graph-policy-recovery-drops.jpg",
+    "width": 1920,
+    "height": 1080,
+    "durationSeconds": 16.45,
+    "experimentType": "real experiment",
+    "alt": "A multi-panel outdoor recording shows a physical UAV recovering and stabilizing after drops.",
+    "caption": "Aggressive recovery with the onboard graph policy. Research: Yu Tang Liu and collaborators.",
+    "credit": "Provided by Meysam Basiri for the group website.",
+    "audio": "original audio retained",
+    "source": {
+      "id": "U11",
+      "file": "drops.mp4",
+      "suppliedOn": "2026-11-26",
+      "authorization": "User supplied this video and requested its publication on the group website.",
+      "posterFrameSeconds": 10
+    },
+    "sourceHashes": {
+      "media/videos/graph-policy-recovery-drops.mp4": "d1564e305c4ce8051db62b75ba527ea0c3ce78d74a4e938eb5a0c5e83fc2809c",
+      "media/posters/graph-policy-recovery-drops.jpg": "9fa15421055fb36414115cef3b5fc41172d627e0f19e54db618a38f623da41a3"
+    }
+  },
+  {
+    "id": "u12-moving-platform-landing",
+    "title": "Autonomous landing on a moving ground platform",
+    "type": "video",
+    "path": "media/videos/moving-platform-landing.mp4",
+    "poster": "media/posters/moving-platform-landing.jpg",
+    "width": 1920,
+    "height": 1080,
+    "durationSeconds": 13.78,
+    "experimentType": "real experiment",
+    "alt": "A multirotor descends toward a fiducial-marked platform on a moving ground robot between rows of solar panels.",
+    "caption": "Outdoor autonomous landing on a moving ground platform.",
+    "credit": "Provided by Meysam Basiri for the group website.",
+    "audio": "original audio retained",
+    "source": {
+      "id": "U12",
+      "file": "mobile landing.mp4",
+      "suppliedOn": "2026-11-26",
+      "authorization": "User supplied this video and requested its publication on the group website.",
+      "posterFrameSeconds": 11
+    },
+    "sourceHashes": {
+      "media/videos/moving-platform-landing.mp4": "0128478eac54bbd434f7e50b33828ca4de259b00d265ac52f06b5a4577599cbc",
+      "media/posters/moving-platform-landing.jpg": "ebe4033bc9fde85520ae09dfb997cb5a7873a99f49c91632a90c37f351148c1b"
+    }
   }
 ]

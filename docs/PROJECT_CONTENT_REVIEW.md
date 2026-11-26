@@ -17,7 +17,7 @@ All 23 catalogue projects are represented. Published records use the current cit
 
 ## Moving-platform following and landing
 
-- Add an approved project-specific photograph or demonstration video if available; none was identified in the supplied presentation. Do not substitute unrelated UAV imagery or imply that autonomous recharging itself was demonstrated.
+- Resolved on 26 November: the author supplied U12, mobile landing.mp4, as the project highlight. It shows a physical UAV approaching and landing on a fiducial-marked moving ground platform in an outdoor solar-farm setting. The original MP4 and its audio are retained, with a genuine poster frame at 11 seconds. No autonomous-recharging claim is added.
 
 ## Bimodal rolling–flying robot
 
@@ -41,6 +41,9 @@ All 23 catalogue projects are represented. Published records use the current cit
 - No final thesis/publication metadata is supplied for Lorenzo’s simulation work. Its source attribution remains the author-supplied presentation.
 
 ## Multitask graph-policy attitude control
+
+- Author update, 26 November: the parallel Isaac Gym training simulation is the main highlight. Normal tracking and the new U11 drops.mp4 recovery montage appear side by side below. U11 replaces the former s11-media23 recording on the page; the original new video and its audio are preserved, with a genuine poster at 10 seconds.
+- The published 13/13 recovery count and 1–3 second rotor-disengagement conditions retain their paper attribution. The new montage is not used to infer additional trial counts or per-panel disengagement durations.
 
 - The slide-25 free-fall composite contains conflicting 1–5 second shorthand and is not selected. Use the paper’s 1–3 second rotor-disengagement condition unless later trials are documented.
 

@@ -26,6 +26,8 @@ All 14 platform images from platforms.pptx are included. On 12 November the user
 
 ## November branding and project-media update
 
+Resolved in the subsequent media update: the author supplied the moving-platform landing demonstration (U12) and the graph-policy recovery montage (U11). The moving-platform page no longer lacks project-specific media. Its solar-farm footage is labelled as hardware, and the graph-policy training highlight remains labelled simulation. The sitewide subtitle includes IRSg as requested.
+
 Resolved by the author's 26 November clarification: the LiDAR-inertial page now attributes the approximately 62% reduction in mean pose error and approximately 4% computation increase against FAST-LIO2 to the Quinta do Peru outdoor evaluation. The supplied maps show the proposed method on the left and FAST-LIO2 on the right. This direct clarification supersedes the earlier brief's unresolved benchmark/location attribution.
 
 The new marginal-gain video is approved for the public page and labelled as simulation and outdoor experiments. A final manuscript and exact author list are still needed before adding its publication record; no provisional numerical gain is repeated in page text.

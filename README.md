@@ -28,7 +28,7 @@ No package installation is required. The builder uses only Node's standard libra
 - **/publications/**: bibliography grouped by year, with search, publication-type filters, publisher/preprint links, individual verified citations and a bibliography download.
 - **/research/**: searchable project index grouped by research theme and publication status. All 23 catalogue projects have working pages, including two explicitly marked as research in progress.
 - **/platforms/**: a compact showcase of the group’s aerial platform design, build and integration experience. All 14 platform images from the newly supplied slide are included, with descriptive captions, image links, related research and collaboration contact. It is linked from the main navigation and homepage introduction.
-- The additional project pages explain their problem, approach, evidence, contributors and exact publications. The warehouse project includes the user-supplied UAV/UGV photograph and real following experiment from external and onboard views. Moving-platform landing remains a text-led case study where no dedicated media was supplied.
+- The additional project pages explain their problem, approach, evidence, contributors and exact publications. The warehouse project includes the user-supplied UAV/UGV photograph and real following experiment from external and onboard views. The moving-platform landing project highlights the author-supplied outdoor solar-farm demonstration.
 - A useful 404 page, robots.txt and sitemap.xml.
 - Responsive layouts, keyboard navigation, visible focus, a skip link, native video controls, silent-video descriptions, and reduced-motion support.
 
@@ -67,3 +67,5 @@ Do not copy the original PPTX, handoff ZIP, CV or research-source PDFs into this
 ## November 2026 branding and media update
 
 The homepage and footer now show the supplied Técnico, ISR and IRSg artwork. The marginal-gain project highlights the new simulation/outdoor comparison video, the LiDAR project highlights John Lewis Devassy’s mapping video and the supplied golf-course images, and the trimodal page leads with its design animation. Energy-aware planning pairs its input and computed-path figures. All project people sections place Meysam Basiri last with his ISR appointment; publication author order is preserved. Public copy is written for website visitors, while extraction notes and unresolved source questions remain in private documentation.
+
+The graph-policy attitude-control page highlights parallel training simulation, with normal tracking and the new drop-recovery montage together below. The brand subtitle is maintained in content/site.json and includes IRSg. New experimental video originals and their audio are preserved with source hashes.

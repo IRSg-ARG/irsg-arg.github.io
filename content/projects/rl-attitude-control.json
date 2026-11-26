@@ -15,7 +15,7 @@
   "publicationIds": [
     "liu2025graph"
   ],
-  "primaryMediaId": "s11-media23",
+  "primaryMediaId": "s11-media21",
   "problem": {
     "heading": "Tracking and recovery demand different behaviour.",
     "paragraphs": [
@@ -68,10 +68,10 @@
   ],
   "media": [
     {
-      "id": "s11-media23",
-      "label": "Hardware experiment · aggressive recovery",
-      "caption": "Aggressive recovery with the graph policy from Yu Tang Liu and collaborators’ IROS 2025 work.",
-      "description": "An outdoor recovery composite shows the physical UAV stabilizing under the learned controller."
+      "id": "s11-media21",
+      "label": "Training simulation",
+      "caption": "Parallel simulation used to train the multitask policy.",
+      "description": "An Isaac Gym visualization shows simulated UAVs during policy training."
     },
     {
       "id": "s11-media24",
@@ -80,10 +80,10 @@
       "description": "A physical flight demonstration shows normal attitude-tracking behaviour."
     },
     {
-      "id": "s11-media21",
-      "label": "Training simulation",
-      "caption": "Parallel simulation used to train the multitask policy.",
-      "description": "An Isaac Gym visualization shows simulated UAVs during policy training."
+      "id": "u11-graph-policy-drops",
+      "label": "Hardware experiment · aggressive recovery",
+      "caption": "Aggressive recovery with the onboard graph policy. Research: Yu Tang Liu and collaborators.",
+      "description": "A multi-panel outdoor recording shows a physical UAV recovering and stabilizing after drops."
     }
   ],
   "relatedSlugs": [
@@ -99,7 +99,8 @@
   "sourceReferences": [
     "liu2025graph",
     "WEBSITE_INFORMATION_SHEET.md sections 5C and 7; published 1–3 s conditions override slide-25 shorthand",
-    "S11 slides 23–25; media manifest"
+    "S11 slides 23–25; media manifest",
+    "Author update, 26 November 2026: parallel training simulation is the main highlight; U11 drops.mp4 replaces the former aggressive-recovery clip beside normal tracking. Published trial counts and rotor-disengagement conditions remain attributed to the paper."
   ],
   "editorQuestions": [
     "The slide-25 free-fall composite contains conflicting 1–5 second shorthand and is not selected. Use the paper’s 1–3 second rotor-disengagement condition unless later trials are documented."

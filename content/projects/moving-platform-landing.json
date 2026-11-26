@@ -15,7 +15,7 @@
   "publicationIds": [
     "morales2023landing"
   ],
-  "primaryMediaId": null,
+  "primaryMediaId": "u12-moving-platform-landing",
   "problem": {
     "heading": "Return to a platform that keeps moving.",
     "paragraphs": [
@@ -42,7 +42,14 @@
       "text": "Physical experiments at Instituto Superior Técnico used a hexacopter and a modified Jackal ground robot."
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "u12-moving-platform-landing",
+      "label": "Hardware experiment · moving-platform landing",
+      "caption": "Outdoor autonomous landing on a moving ground platform.",
+      "description": "A multirotor descends toward a fiducial-marked platform on a moving ground robot between rows of solar panels."
+    }
+  ],
   "relatedSlugs": [
     "aerial-ground-warehouse",
     "visual-target-following",
@@ -52,11 +59,10 @@
   "sourceReferences": [
     "PROJECT_AND_MEDIA_INDEX.md: Moving-platform following and landing",
     "morales2023landing",
-    "https://www.mdpi.com/1424-8220/23/2/829 — primary publisher abstract checked 10 November 2026"
+    "https://www.mdpi.com/1424-8220/23/2/829 — primary publisher abstract checked 10 November 2026",
+    "Author-supplied U12 mobile landing.mp4, 26 November 2026: outdoor autonomous landing on a moving ground robot; solar panels are visible in the real experiment."
   ],
-  "editorQuestions": [
-    "Add an approved project-specific photograph or demonstration video if available; none was identified in the supplied presentation. Do not substitute unrelated UAV imagery or imply that autonomous recharging itself was demonstrated."
-  ],
+  "editorQuestions": [],
   "type": "catalogue",
   "themeId": "heterogeneous"
 }
